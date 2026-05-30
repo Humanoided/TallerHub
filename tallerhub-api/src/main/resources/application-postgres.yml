@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/tallerhub
+    username: postgres
+    password: postgres
+
+  jpa:
+    hibernate:
+      # Para desarrollo/entregas académicas: recrea el esquema en cada arranque.
+      # Esto evita errores 500 por "schema viejo" cuando cambian entidades.
+      # En producción lo correcto es usar migraciones (Flyway/Liquibase) y dejar esto en validate.
+      ddl-auto: create
+    properties:
+      hibernate:
+        format_sql: true

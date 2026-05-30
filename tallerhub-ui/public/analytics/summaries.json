@@ -1,0 +1,407 @@
+{
+  "eventsByCity": [
+    {
+      "city": "Barranquilla",
+      "events_count": 2,
+      "capacity_total": 80,
+      "capacity_avg": 40.0
+    },
+    {
+      "city": "Medellin",
+      "events_count": 2,
+      "capacity_total": 40,
+      "capacity_avg": 20.0
+    },
+    {
+      "city": "Bogotá",
+      "events_count": 1,
+      "capacity_total": 40,
+      "capacity_avg": 40.0
+    },
+    {
+      "city": "Bucaramanga",
+      "events_count": 1,
+      "capacity_total": 32,
+      "capacity_avg": 32.0
+    },
+    {
+      "city": "Cali",
+      "events_count": 1,
+      "capacity_total": 35,
+      "capacity_avg": 35.0
+    },
+    {
+      "city": "Envigado",
+      "events_count": 1,
+      "capacity_total": 22,
+      "capacity_avg": 22.0
+    },
+    {
+      "city": "Cartagena",
+      "events_count": 1,
+      "capacity_total": 25,
+      "capacity_avg": 25.0
+    },
+    {
+      "city": "Manizales",
+      "events_count": 1,
+      "capacity_total": 28,
+      "capacity_avg": 28.0
+    },
+    {
+      "city": "Medellín",
+      "events_count": 1,
+      "capacity_total": 30,
+      "capacity_avg": 30.0
+    },
+    {
+      "city": "Pereira",
+      "events_count": 1,
+      "capacity_total": 45,
+      "capacity_avg": 45.0
+    },
+    {
+      "city": "Remoto",
+      "events_count": 1,
+      "capacity_total": 50,
+      "capacity_avg": 50.0
+    }
+  ],
+  "eventsByCategory": [
+    {
+      "category_name": "Programación",
+      "events_count": 3,
+      "capacity_total": 115,
+      "capacity_avg": 38.33
+    },
+    {
+      "category_name": "Diseño",
+      "events_count": 2,
+      "capacity_total": 62,
+      "capacity_avg": 31.0
+    },
+    {
+      "category_name": "Negocios",
+      "events_count": 1,
+      "capacity_total": 60,
+      "capacity_avg": 60.0
+    },
+    {
+      "category_name": "Data / Analítica",
+      "events_count": 2,
+      "capacity_total": 53,
+      "capacity_avg": 26.5
+    },
+    {
+      "category_name": "Inteligencia Artificial",
+      "events_count": 1,
+      "capacity_total": 45,
+      "capacity_avg": 45.0
+    },
+    {
+      "category_name": "Ocio",
+      "events_count": 2,
+      "capacity_total": 40,
+      "capacity_avg": 20.0
+    },
+    {
+      "category_name": "Marketing Digital",
+      "events_count": 1,
+      "capacity_total": 32,
+      "capacity_avg": 32.0
+    },
+    {
+      "category_name": "Sin categoría",
+      "events_count": 1,
+      "capacity_total": 20,
+      "capacity_avg": 20.0
+    }
+  ],
+  "reservationsByStatus": [
+    {
+      "status": "CONFIRMED",
+      "count": 53
+    },
+    {
+      "status": "CHECKED_IN",
+      "count": 33
+    },
+    {
+      "status": "CANCELLED",
+      "count": 14
+    }
+  ],
+  "reservationsByCityStatus": [
+    {
+      "event_city": "Barranquilla",
+      "status": "CONFIRMED",
+      "count": 6
+    },
+    {
+      "event_city": "Barranquilla",
+      "status": "CHECKED_IN",
+      "count": 4
+    },
+    {
+      "event_city": "Barranquilla",
+      "status": "CANCELLED",
+      "count": 1
+    },
+    {
+      "event_city": "Bogotá",
+      "status": "CONFIRMED",
+      "count": 7
+    },
+    {
+      "event_city": "Bogotá",
+      "status": "CHECKED_IN",
+      "count": 5
+    },
+    {
+      "event_city": "Bogotá",
+      "status": "CANCELLED",
+      "count": 2
+    },
+    {
+      "event_city": "Bucaramanga",
+      "status": "CONFIRMED",
+      "count": 4
+    },
+    {
+      "event_city": "Bucaramanga",
+      "status": "CHECKED_IN",
+      "count": 3
+    },
+    {
+      "event_city": "Bucaramanga",
+      "status": "CANCELLED",
+      "count": 2
+    },
+    {
+      "event_city": "Cali",
+      "status": "CONFIRMED",
+      "count": 9
+    },
+    {
+      "event_city": "Cali",
+      "status": "CHECKED_IN",
+      "count": 6
+    },
+    {
+      "event_city": "Cali",
+      "status": "CANCELLED",
+      "count": 2
+    },
+    {
+      "event_city": "Cartagena",
+      "status": "CONFIRMED",
+      "count": 7
+    },
+    {
+      "event_city": "Cartagena",
+      "status": "CHECKED_IN",
+      "count": 4
+    },
+    {
+      "event_city": "Cartagena",
+      "status": "CANCELLED",
+      "count": 2
+    },
+    {
+      "event_city": "Medellin",
+      "status": "CHECKED_IN",
+      "count": 1
+    },
+    {
+      "event_city": "Medellín",
+      "status": "CONFIRMED",
+      "count": 5
+    },
+    {
+      "event_city": "Medellín",
+      "status": "CHECKED_IN",
+      "count": 2
+    },
+    {
+      "event_city": "Medellín",
+      "status": "CANCELLED",
+      "count": 1
+    },
+    {
+      "event_city": "Pereira",
+      "status": "CONFIRMED",
+      "count": 8
+    },
+    {
+      "event_city": "Pereira",
+      "status": "CHECKED_IN",
+      "count": 5
+    },
+    {
+      "event_city": "Pereira",
+      "status": "CANCELLED",
+      "count": 3
+    },
+    {
+      "event_city": "Remoto",
+      "status": "CONFIRMED",
+      "count": 7
+    },
+    {
+      "event_city": "Remoto",
+      "status": "CHECKED_IN",
+      "count": 3
+    },
+    {
+      "event_city": "Remoto",
+      "status": "CANCELLED",
+      "count": 1
+    }
+  ],
+  "usersByRole": [
+    {
+      "role": "ATTENDEE",
+      "count": 20
+    },
+    {
+      "role": "ORGANIZER",
+      "count": 2
+    },
+    {
+      "role": "ADMIN",
+      "count": 1
+    }
+  ],
+  "eventOccupancy": [
+    {
+      "id": 4,
+      "title": "Git & GitHub Flujo Profesional",
+      "city": "Cali",
+      "category_name": "Programación",
+      "status": "PUBLISHED",
+      "capacity": 35,
+      "total_reservations": 17,
+      "active_reservations": 15,
+      "checked_in_reservations": 6,
+      "occupancy_rate": 0.4286,
+      "available_seats": 20
+    },
+    {
+      "id": 7,
+      "title": "IA Generativa aplicada a Proyectos",
+      "city": "Pereira",
+      "category_name": "Inteligencia Artificial",
+      "status": "PUBLISHED",
+      "capacity": 45,
+      "total_reservations": 16,
+      "active_reservations": 13,
+      "checked_in_reservations": 5,
+      "occupancy_rate": 0.2889,
+      "available_seats": 32
+    },
+    {
+      "id": 3,
+      "title": "UX/UI para Developers",
+      "city": "Bogotá",
+      "category_name": "Diseño",
+      "status": "PUBLISHED",
+      "capacity": 40,
+      "total_reservations": 14,
+      "active_reservations": 12,
+      "checked_in_reservations": 5,
+      "occupancy_rate": 0.3,
+      "available_seats": 28
+    },
+    {
+      "id": 6,
+      "title": "Pandas para Análisis Exploratorio",
+      "city": "Cartagena",
+      "category_name": "Data / Analítica",
+      "status": "PUBLISHED",
+      "capacity": 25,
+      "total_reservations": 13,
+      "active_reservations": 11,
+      "checked_in_reservations": 4,
+      "occupancy_rate": 0.44,
+      "available_seats": 14
+    },
+    {
+      "id": 2,
+      "title": "Introducción a Spring Boot",
+      "city": "Remoto",
+      "category_name": "Programación",
+      "status": "PUBLISHED",
+      "capacity": 50,
+      "total_reservations": 11,
+      "active_reservations": 10,
+      "checked_in_reservations": 3,
+      "occupancy_rate": 0.2,
+      "available_seats": 40
+    },
+    {
+      "id": 5,
+      "title": "Pitch de Startups",
+      "city": "Barranquilla",
+      "category_name": "Negocios",
+      "status": "PUBLISHED",
+      "capacity": 60,
+      "total_reservations": 10,
+      "active_reservations": 9,
+      "checked_in_reservations": 3,
+      "occupancy_rate": 0.15,
+      "available_seats": 51
+    },
+    {
+      "id": 8,
+      "title": "Growth Marketing para Apps",
+      "city": "Bucaramanga",
+      "category_name": "Marketing Digital",
+      "status": "PUBLISHED",
+      "capacity": 32,
+      "total_reservations": 9,
+      "active_reservations": 7,
+      "checked_in_reservations": 3,
+      "occupancy_rate": 0.2188,
+      "available_seats": 25
+    },
+    {
+      "id": 1,
+      "title": "Taller de Java Básico",
+      "city": "Medellín",
+      "category_name": "Programación",
+      "status": "PUBLISHED",
+      "capacity": 30,
+      "total_reservations": 8,
+      "active_reservations": 7,
+      "checked_in_reservations": 2,
+      "occupancy_rate": 0.2333,
+      "available_seats": 23
+    },
+    {
+      "id": 12,
+      "title": "Torneo de futbol",
+      "city": "Medellin",
+      "category_name": "Sin categoría",
+      "status": "PUBLISHED",
+      "capacity": 20,
+      "total_reservations": 1,
+      "active_reservations": 1,
+      "checked_in_reservations": 1,
+      "occupancy_rate": 0.05,
+      "available_seats": 19
+    },
+    {
+      "id": 13,
+      "title": "Torneo de Basket",
+      "city": "Barranquilla",
+      "category_name": "Ocio",
+      "status": "PUBLISHED",
+      "capacity": 20,
+      "total_reservations": 1,
+      "active_reservations": 1,
+      "checked_in_reservations": 1,
+      "occupancy_rate": 0.05,
+      "available_seats": 19
+    }
+  ]
+}

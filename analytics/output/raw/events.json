@@ -1,0 +1,285 @@
+[
+  {
+    "id": 1,
+    "organizer": {
+      "id": 2,
+      "name": "Organizador Demo",
+      "email": "organizer@tallerhub.com",
+      "role": "ORGANIZER"
+    },
+    "category": {
+      "id": 1,
+      "name": "Programación"
+    },
+    "title": "Taller de Java Básico",
+    "description": "Aprende fundamentos de Java y POO.",
+    "venue": "Campus CESDE",
+    "address": "Calle 00 #00-00",
+    "city": "Medellín",
+    "startAt": "2026-06-02T09:00:00",
+    "endAt": "2026-06-02T12:00:00",
+    "capacity": 30,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": 2,
+    "organizer": {
+      "id": 2,
+      "name": "Organizador Demo",
+      "email": "organizer@tallerhub.com",
+      "role": "ORGANIZER"
+    },
+    "category": {
+      "id": 1,
+      "name": "Programación"
+    },
+    "title": "Introducción a Spring Boot",
+    "description": "Crea tu primera API REST con Spring Boot.",
+    "venue": "Online",
+    "address": null,
+    "city": "Remoto",
+    "startAt": "2026-06-04T18:00:00",
+    "endAt": "2026-06-04T20:00:00",
+    "capacity": 50,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": 3,
+    "organizer": {
+      "id": 2,
+      "name": "Organizador Demo",
+      "email": "organizer@tallerhub.com",
+      "role": "ORGANIZER"
+    },
+    "category": {
+      "id": 2,
+      "name": "Diseño"
+    },
+    "title": "UX/UI para Developers",
+    "description": "Principios de diseño aplicados a productos web.",
+    "venue": "Auditorio Central",
+    "address": "Carrera 7 # 123-45",
+    "city": "Bogotá",
+    "startAt": "2026-06-07T10:00:00",
+    "endAt": "2026-06-07T13:00:00",
+    "capacity": 40,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": 4,
+    "organizer": {
+      "id": 2,
+      "name": "Organizador Demo",
+      "email": "organizer@tallerhub.com",
+      "role": "ORGANIZER"
+    },
+    "category": {
+      "id": 1,
+      "name": "Programación"
+    },
+    "title": "Git & GitHub Flujo Profesional",
+    "description": "Branching, PRs y code review.",
+    "venue": "Sede Norte",
+    "address": "Av. 5 # 55-10",
+    "city": "Cali",
+    "startAt": "2026-06-09T14:00:00",
+    "endAt": "2026-06-09T17:00:00",
+    "capacity": 35,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": 5,
+    "organizer": {
+      "id": 2,
+      "name": "Organizador Demo",
+      "email": "organizer@tallerhub.com",
+      "role": "ORGANIZER"
+    },
+    "category": {
+      "id": 3,
+      "name": "Negocios"
+    },
+    "title": "Pitch de Startups",
+    "description": "De idea a negocio validable.",
+    "venue": "Cámara de Comercio",
+    "address": "Centro, Calle 30 # 10-20",
+    "city": "Barranquilla",
+    "startAt": "2026-06-11T09:30:00",
+    "endAt": "2026-06-11T11:30:00",
+    "capacity": 60,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": 6,
+    "organizer": {
+      "id": 2,
+      "name": "Organizador Demo",
+      "email": "organizer@tallerhub.com",
+      "role": "ORGANIZER"
+    },
+    "category": {
+      "id": 4,
+      "name": "Data / Analítica"
+    },
+    "title": "Pandas para Análisis Exploratorio",
+    "description": "Limpieza, describe(), query() y groupby().",
+    "venue": "Laboratorio de Sistemas",
+    "address": "Calle 45 # 8-12",
+    "city": "Cartagena",
+    "startAt": "2026-06-14T08:00:00",
+    "endAt": "2026-06-14T11:00:00",
+    "capacity": 25,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": 7,
+    "organizer": {
+      "id": 2,
+      "name": "Organizador Demo",
+      "email": "organizer@tallerhub.com",
+      "role": "ORGANIZER"
+    },
+    "category": {
+      "id": 5,
+      "name": "Inteligencia Artificial"
+    },
+    "title": "IA Generativa aplicada a Proyectos",
+    "description": "Casos de uso reales con IA generativa.",
+    "venue": "Centro de Innovación",
+    "address": "Av. Circunvalar # 12-44",
+    "city": "Pereira",
+    "startAt": "2026-06-17T16:00:00",
+    "endAt": "2026-06-17T19:00:00",
+    "capacity": 45,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": 8,
+    "organizer": {
+      "id": 2,
+      "name": "Organizador Demo",
+      "email": "organizer@tallerhub.com",
+      "role": "ORGANIZER"
+    },
+    "category": {
+      "id": 6,
+      "name": "Marketing Digital"
+    },
+    "title": "Growth Marketing para Apps",
+    "description": "Métricas, adquisición y retención de usuarios.",
+    "venue": "Coworking Labs",
+    "address": "Cra 33 # 22-15",
+    "city": "Bucaramanga",
+    "startAt": "2026-06-19T10:00:00",
+    "endAt": "2026-06-19T12:00:00",
+    "capacity": 32,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": 9,
+    "organizer": {
+      "id": 2,
+      "name": "Organizador Demo",
+      "email": "organizer@tallerhub.com",
+      "role": "ORGANIZER"
+    },
+    "category": {
+      "id": 4,
+      "name": "Data / Analítica"
+    },
+    "title": "Dashboards con React y Datos",
+    "description": "Visualización final del análisis en React.",
+    "venue": "Universidad Demo",
+    "address": "Calle 10 # 20-30",
+    "city": "Manizales",
+    "startAt": "2026-06-24T09:00:00",
+    "endAt": "2026-06-24T12:00:00",
+    "capacity": 28,
+    "status": "DRAFT"
+  },
+  {
+    "id": 10,
+    "organizer": {
+      "id": 2,
+      "name": "Organizador Demo",
+      "email": "organizer@tallerhub.com",
+      "role": "ORGANIZER"
+    },
+    "category": {
+      "id": 2,
+      "name": "Diseño"
+    },
+    "title": "Design Systems para Frontend",
+    "description": "Componentes reutilizables y escalables.",
+    "venue": "Casa Creativa",
+    "address": "Calle 39 Sur # 48-50",
+    "city": "Envigado",
+    "startAt": "2026-06-29T14:00:00",
+    "endAt": "2026-06-29T17:00:00",
+    "capacity": 22,
+    "status": "CANCELLED"
+  },
+  {
+    "id": 11,
+    "organizer": {
+      "id": 23,
+      "name": "Juan Jose",
+      "email": "juan@gmail.com",
+      "role": "ORGANIZER"
+    },
+    "category": {
+      "id": 7,
+      "name": "Ocio"
+    },
+    "title": "Taller de futbol",
+    "description": "xx",
+    "venue": "Campus CESDE",
+    "address": null,
+    "city": "Medellin",
+    "startAt": "2000-09-09T11:11:00",
+    "endAt": "2001-09-09T11:11:00",
+    "capacity": 20,
+    "status": "DRAFT"
+  },
+  {
+    "id": 12,
+    "organizer": {
+      "id": 23,
+      "name": "Juan Jose",
+      "email": "juan@gmail.com",
+      "role": "ORGANIZER"
+    },
+    "category": null,
+    "title": "Torneo de futbol",
+    "description": null,
+    "venue": "Campus CESDE",
+    "address": null,
+    "city": "Medellin",
+    "startAt": "2000-12-21T11:11:00",
+    "endAt": "2001-09-01T11:11:00",
+    "capacity": 20,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": 13,
+    "organizer": {
+      "id": 23,
+      "name": "Juan Jose",
+      "email": "juan@gmail.com",
+      "role": "ORGANIZER"
+    },
+    "category": {
+      "id": 7,
+      "name": "Ocio"
+    },
+    "title": "Torneo de Basket",
+    "description": null,
+    "venue": "Campus CESDE",
+    "address": null,
+    "city": "Barranquilla",
+    "startAt": "1900-01-01T11:11:00",
+    "endAt": "1901-11-11T11:11:00",
+    "capacity": 20,
+    "status": "PUBLISHED"
+  }
+]

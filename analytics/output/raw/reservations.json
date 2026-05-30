@@ -1,0 +1,3499 @@
+[
+  {
+    "id": 1,
+    "event": {
+      "id": 1,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Taller de Java Básico",
+      "description": "Aprende fundamentos de Java y POO.",
+      "venue": "Campus CESDE",
+      "address": "Calle 00 #00-00",
+      "city": "Medellín",
+      "startAt": "2026-06-02T09:00:00",
+      "endAt": "2026-06-02T12:00:00",
+      "capacity": 30,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 3,
+      "name": "Asistente Demo",
+      "email": "attendee@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "eab5e03e-7bbe-4469-a130-d5b0d7565dd5",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 2,
+    "event": {
+      "id": 1,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Taller de Java Básico",
+      "description": "Aprende fundamentos de Java y POO.",
+      "venue": "Campus CESDE",
+      "address": "Calle 00 #00-00",
+      "city": "Medellín",
+      "startAt": "2026-06-02T09:00:00",
+      "endAt": "2026-06-02T12:00:00",
+      "capacity": 30,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 4,
+      "name": "Laura Gómez",
+      "email": "laura@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "59f14417-1718-426f-b4a4-4e364ef6def9",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 3,
+    "event": {
+      "id": 1,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Taller de Java Básico",
+      "description": "Aprende fundamentos de Java y POO.",
+      "venue": "Campus CESDE",
+      "address": "Calle 00 #00-00",
+      "city": "Medellín",
+      "startAt": "2026-06-02T09:00:00",
+      "endAt": "2026-06-02T12:00:00",
+      "capacity": 30,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 5,
+      "name": "Mateo Torres",
+      "email": "mateo@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "87c30739-fe7d-46f4-be3e-18bd4d040387",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 4,
+    "event": {
+      "id": 1,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Taller de Java Básico",
+      "description": "Aprende fundamentos de Java y POO.",
+      "venue": "Campus CESDE",
+      "address": "Calle 00 #00-00",
+      "city": "Medellín",
+      "startAt": "2026-06-02T09:00:00",
+      "endAt": "2026-06-02T12:00:00",
+      "capacity": 30,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 6,
+      "name": "Sofía Restrepo",
+      "email": "sofia@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "e7722d83-b346-430c-8ced-13edad8c2c02",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.667283"
+  },
+  {
+    "id": 5,
+    "event": {
+      "id": 1,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Taller de Java Básico",
+      "description": "Aprende fundamentos de Java y POO.",
+      "venue": "Campus CESDE",
+      "address": "Calle 00 #00-00",
+      "city": "Medellín",
+      "startAt": "2026-06-02T09:00:00",
+      "endAt": "2026-06-02T12:00:00",
+      "capacity": 30,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 7,
+      "name": "Daniel Pérez",
+      "email": "daniel@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "40a8f093-96be-47fd-bfea-e960df051199",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 6,
+    "event": {
+      "id": 1,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Taller de Java Básico",
+      "description": "Aprende fundamentos de Java y POO.",
+      "venue": "Campus CESDE",
+      "address": "Calle 00 #00-00",
+      "city": "Medellín",
+      "startAt": "2026-06-02T09:00:00",
+      "endAt": "2026-06-02T12:00:00",
+      "capacity": 30,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 8,
+      "name": "Valentina Ruiz",
+      "email": "valentina@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "28d26dff-d076-4efc-a188-5d7655c8692c",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 7,
+    "event": {
+      "id": 1,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Taller de Java Básico",
+      "description": "Aprende fundamentos de Java y POO.",
+      "venue": "Campus CESDE",
+      "address": "Calle 00 #00-00",
+      "city": "Medellín",
+      "startAt": "2026-06-02T09:00:00",
+      "endAt": "2026-06-02T12:00:00",
+      "capacity": 30,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 9,
+      "name": "Camila Moreno",
+      "email": "camila@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "72025da8-c188-4966-9db9-501f3999b6c5",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.667283"
+  },
+  {
+    "id": 8,
+    "event": {
+      "id": 1,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Taller de Java Básico",
+      "description": "Aprende fundamentos de Java y POO.",
+      "venue": "Campus CESDE",
+      "address": "Calle 00 #00-00",
+      "city": "Medellín",
+      "startAt": "2026-06-02T09:00:00",
+      "endAt": "2026-06-02T12:00:00",
+      "capacity": 30,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 10,
+      "name": "Andrés Cano",
+      "email": "andres@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CANCELLED",
+    "qrToken": "514b47bb-3cc1-4366-a329-f1c4d25283d6",
+    "cancelledAt": "2026-05-29T08:53:57.667283",
+    "checkedInAt": null
+  },
+  {
+    "id": 9,
+    "event": {
+      "id": 2,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Introducción a Spring Boot",
+      "description": "Crea tu primera API REST con Spring Boot.",
+      "venue": "Online",
+      "address": null,
+      "city": "Remoto",
+      "startAt": "2026-06-04T18:00:00",
+      "endAt": "2026-06-04T20:00:00",
+      "capacity": 50,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 4,
+      "name": "Laura Gómez",
+      "email": "laura@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "7628b0ee-83c7-4603-8a97-8da31450a7f1",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 10,
+    "event": {
+      "id": 2,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Introducción a Spring Boot",
+      "description": "Crea tu primera API REST con Spring Boot.",
+      "venue": "Online",
+      "address": null,
+      "city": "Remoto",
+      "startAt": "2026-06-04T18:00:00",
+      "endAt": "2026-06-04T20:00:00",
+      "capacity": 50,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 5,
+      "name": "Mateo Torres",
+      "email": "mateo@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "2c108aaa-8787-4a64-b05c-6cfcab026c94",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 11,
+    "event": {
+      "id": 2,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Introducción a Spring Boot",
+      "description": "Crea tu primera API REST con Spring Boot.",
+      "venue": "Online",
+      "address": null,
+      "city": "Remoto",
+      "startAt": "2026-06-04T18:00:00",
+      "endAt": "2026-06-04T20:00:00",
+      "capacity": 50,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 6,
+      "name": "Sofía Restrepo",
+      "email": "sofia@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "469db0dc-d2da-44d3-9ea7-96ad11497208",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.667283"
+  },
+  {
+    "id": 12,
+    "event": {
+      "id": 2,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Introducción a Spring Boot",
+      "description": "Crea tu primera API REST con Spring Boot.",
+      "venue": "Online",
+      "address": null,
+      "city": "Remoto",
+      "startAt": "2026-06-04T18:00:00",
+      "endAt": "2026-06-04T20:00:00",
+      "capacity": 50,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 7,
+      "name": "Daniel Pérez",
+      "email": "daniel@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "15cf2c50-093c-47d0-981c-7dd3abc0e12e",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 13,
+    "event": {
+      "id": 2,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Introducción a Spring Boot",
+      "description": "Crea tu primera API REST con Spring Boot.",
+      "venue": "Online",
+      "address": null,
+      "city": "Remoto",
+      "startAt": "2026-06-04T18:00:00",
+      "endAt": "2026-06-04T20:00:00",
+      "capacity": 50,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 8,
+      "name": "Valentina Ruiz",
+      "email": "valentina@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "d3189e05-259b-419a-ab3c-ebbdec1d97a4",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 14,
+    "event": {
+      "id": 2,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Introducción a Spring Boot",
+      "description": "Crea tu primera API REST con Spring Boot.",
+      "venue": "Online",
+      "address": null,
+      "city": "Remoto",
+      "startAt": "2026-06-04T18:00:00",
+      "endAt": "2026-06-04T20:00:00",
+      "capacity": 50,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 9,
+      "name": "Camila Moreno",
+      "email": "camila@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "fc209a6a-91fe-4fc6-addb-5de258e9476a",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.667283"
+  },
+  {
+    "id": 15,
+    "event": {
+      "id": 2,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Introducción a Spring Boot",
+      "description": "Crea tu primera API REST con Spring Boot.",
+      "venue": "Online",
+      "address": null,
+      "city": "Remoto",
+      "startAt": "2026-06-04T18:00:00",
+      "endAt": "2026-06-04T20:00:00",
+      "capacity": 50,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 10,
+      "name": "Andrés Cano",
+      "email": "andres@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CANCELLED",
+    "qrToken": "fb59169b-83bb-469f-a249-093cf6d24d61",
+    "cancelledAt": "2026-05-29T08:53:57.667283",
+    "checkedInAt": null
+  },
+  {
+    "id": 16,
+    "event": {
+      "id": 2,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Introducción a Spring Boot",
+      "description": "Crea tu primera API REST con Spring Boot.",
+      "venue": "Online",
+      "address": null,
+      "city": "Remoto",
+      "startAt": "2026-06-04T18:00:00",
+      "endAt": "2026-06-04T20:00:00",
+      "capacity": 50,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 11,
+      "name": "Isabella Mejía",
+      "email": "isabella@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "c04fbe54-7d40-40ea-ae4f-8ae1188fcba1",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 17,
+    "event": {
+      "id": 2,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Introducción a Spring Boot",
+      "description": "Crea tu primera API REST con Spring Boot.",
+      "venue": "Online",
+      "address": null,
+      "city": "Remoto",
+      "startAt": "2026-06-04T18:00:00",
+      "endAt": "2026-06-04T20:00:00",
+      "capacity": 50,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 12,
+      "name": "Juan Esteban",
+      "email": "juan@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "db736579-6f7b-48d8-944e-5381267b8a76",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.668279"
+  },
+  {
+    "id": 18,
+    "event": {
+      "id": 2,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Introducción a Spring Boot",
+      "description": "Crea tu primera API REST con Spring Boot.",
+      "venue": "Online",
+      "address": null,
+      "city": "Remoto",
+      "startAt": "2026-06-04T18:00:00",
+      "endAt": "2026-06-04T20:00:00",
+      "capacity": 50,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 13,
+      "name": "Mariana Ospina",
+      "email": "mariana@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "c5ec66eb-723e-4c7a-8b71-861094a2cefb",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 19,
+    "event": {
+      "id": 2,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Introducción a Spring Boot",
+      "description": "Crea tu primera API REST con Spring Boot.",
+      "venue": "Online",
+      "address": null,
+      "city": "Remoto",
+      "startAt": "2026-06-04T18:00:00",
+      "endAt": "2026-06-04T20:00:00",
+      "capacity": 50,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 14,
+      "name": "Nicolás Herrera",
+      "email": "nicolas@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "f07e46eb-4697-45c0-9b19-3d5f41292a1d",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 20,
+    "event": {
+      "id": 3,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 2,
+        "name": "Diseño"
+      },
+      "title": "UX/UI para Developers",
+      "description": "Principios de diseño aplicados a productos web.",
+      "venue": "Auditorio Central",
+      "address": "Carrera 7 # 123-45",
+      "city": "Bogotá",
+      "startAt": "2026-06-07T10:00:00",
+      "endAt": "2026-06-07T13:00:00",
+      "capacity": 40,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 5,
+      "name": "Mateo Torres",
+      "email": "mateo@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "fb67ac37-4c9e-4ff9-8bcf-9f491eb56028",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 21,
+    "event": {
+      "id": 3,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 2,
+        "name": "Diseño"
+      },
+      "title": "UX/UI para Developers",
+      "description": "Principios de diseño aplicados a productos web.",
+      "venue": "Auditorio Central",
+      "address": "Carrera 7 # 123-45",
+      "city": "Bogotá",
+      "startAt": "2026-06-07T10:00:00",
+      "endAt": "2026-06-07T13:00:00",
+      "capacity": 40,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 6,
+      "name": "Sofía Restrepo",
+      "email": "sofia@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "468a0a3b-48dc-4171-ae0e-5332e70d3f72",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.668279"
+  },
+  {
+    "id": 22,
+    "event": {
+      "id": 3,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 2,
+        "name": "Diseño"
+      },
+      "title": "UX/UI para Developers",
+      "description": "Principios de diseño aplicados a productos web.",
+      "venue": "Auditorio Central",
+      "address": "Carrera 7 # 123-45",
+      "city": "Bogotá",
+      "startAt": "2026-06-07T10:00:00",
+      "endAt": "2026-06-07T13:00:00",
+      "capacity": 40,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 7,
+      "name": "Daniel Pérez",
+      "email": "daniel@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "2710312d-3a24-4976-8a37-36a54b676347",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 23,
+    "event": {
+      "id": 3,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 2,
+        "name": "Diseño"
+      },
+      "title": "UX/UI para Developers",
+      "description": "Principios de diseño aplicados a productos web.",
+      "venue": "Auditorio Central",
+      "address": "Carrera 7 # 123-45",
+      "city": "Bogotá",
+      "startAt": "2026-06-07T10:00:00",
+      "endAt": "2026-06-07T13:00:00",
+      "capacity": 40,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 8,
+      "name": "Valentina Ruiz",
+      "email": "valentina@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "6299c5f9-352d-46ba-bae4-bc38a1b57097",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 24,
+    "event": {
+      "id": 3,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 2,
+        "name": "Diseño"
+      },
+      "title": "UX/UI para Developers",
+      "description": "Principios de diseño aplicados a productos web.",
+      "venue": "Auditorio Central",
+      "address": "Carrera 7 # 123-45",
+      "city": "Bogotá",
+      "startAt": "2026-06-07T10:00:00",
+      "endAt": "2026-06-07T13:00:00",
+      "capacity": 40,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 9,
+      "name": "Camila Moreno",
+      "email": "camila@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "b6355e4b-ddad-438a-9b79-5892bf21364c",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.668279"
+  },
+  {
+    "id": 25,
+    "event": {
+      "id": 3,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 2,
+        "name": "Diseño"
+      },
+      "title": "UX/UI para Developers",
+      "description": "Principios de diseño aplicados a productos web.",
+      "venue": "Auditorio Central",
+      "address": "Carrera 7 # 123-45",
+      "city": "Bogotá",
+      "startAt": "2026-06-07T10:00:00",
+      "endAt": "2026-06-07T13:00:00",
+      "capacity": 40,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 10,
+      "name": "Andrés Cano",
+      "email": "andres@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CANCELLED",
+    "qrToken": "8ce2571a-d3aa-4b66-bcad-1ec3f5adcd5f",
+    "cancelledAt": "2026-05-29T08:53:57.668279",
+    "checkedInAt": null
+  },
+  {
+    "id": 26,
+    "event": {
+      "id": 3,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 2,
+        "name": "Diseño"
+      },
+      "title": "UX/UI para Developers",
+      "description": "Principios de diseño aplicados a productos web.",
+      "venue": "Auditorio Central",
+      "address": "Carrera 7 # 123-45",
+      "city": "Bogotá",
+      "startAt": "2026-06-07T10:00:00",
+      "endAt": "2026-06-07T13:00:00",
+      "capacity": 40,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 11,
+      "name": "Isabella Mejía",
+      "email": "isabella@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "9f74cac1-58d8-4c81-bf25-5b7146c9aad6",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 27,
+    "event": {
+      "id": 3,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 2,
+        "name": "Diseño"
+      },
+      "title": "UX/UI para Developers",
+      "description": "Principios de diseño aplicados a productos web.",
+      "venue": "Auditorio Central",
+      "address": "Carrera 7 # 123-45",
+      "city": "Bogotá",
+      "startAt": "2026-06-07T10:00:00",
+      "endAt": "2026-06-07T13:00:00",
+      "capacity": 40,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 12,
+      "name": "Juan Esteban",
+      "email": "juan@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "c46fbe0f-155f-431a-a81e-f7ecb8f352bc",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.668279"
+  },
+  {
+    "id": 28,
+    "event": {
+      "id": 3,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 2,
+        "name": "Diseño"
+      },
+      "title": "UX/UI para Developers",
+      "description": "Principios de diseño aplicados a productos web.",
+      "venue": "Auditorio Central",
+      "address": "Carrera 7 # 123-45",
+      "city": "Bogotá",
+      "startAt": "2026-06-07T10:00:00",
+      "endAt": "2026-06-07T13:00:00",
+      "capacity": 40,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 13,
+      "name": "Mariana Ospina",
+      "email": "mariana@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "61fb971c-84d0-44b1-9640-12be0c0285b7",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 29,
+    "event": {
+      "id": 3,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 2,
+        "name": "Diseño"
+      },
+      "title": "UX/UI para Developers",
+      "description": "Principios de diseño aplicados a productos web.",
+      "venue": "Auditorio Central",
+      "address": "Carrera 7 # 123-45",
+      "city": "Bogotá",
+      "startAt": "2026-06-07T10:00:00",
+      "endAt": "2026-06-07T13:00:00",
+      "capacity": 40,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 14,
+      "name": "Nicolás Herrera",
+      "email": "nicolas@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "d12b1ecc-e60e-4607-b52e-dc929d837c2b",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 30,
+    "event": {
+      "id": 3,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 2,
+        "name": "Diseño"
+      },
+      "title": "UX/UI para Developers",
+      "description": "Principios de diseño aplicados a productos web.",
+      "venue": "Auditorio Central",
+      "address": "Carrera 7 # 123-45",
+      "city": "Bogotá",
+      "startAt": "2026-06-07T10:00:00",
+      "endAt": "2026-06-07T13:00:00",
+      "capacity": 40,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 15,
+      "name": "Paula Sánchez",
+      "email": "paula@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "04d9f8d6-ee61-4009-862e-821d9fc6a10f",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.668279"
+  },
+  {
+    "id": 31,
+    "event": {
+      "id": 3,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 2,
+        "name": "Diseño"
+      },
+      "title": "UX/UI para Developers",
+      "description": "Principios de diseño aplicados a productos web.",
+      "venue": "Auditorio Central",
+      "address": "Carrera 7 # 123-45",
+      "city": "Bogotá",
+      "startAt": "2026-06-07T10:00:00",
+      "endAt": "2026-06-07T13:00:00",
+      "capacity": 40,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 16,
+      "name": "Samuel Ríos",
+      "email": "samuel@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "0290c804-731d-44b4-98d3-ff5edc4588f4",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 32,
+    "event": {
+      "id": 3,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 2,
+        "name": "Diseño"
+      },
+      "title": "UX/UI para Developers",
+      "description": "Principios de diseño aplicados a productos web.",
+      "venue": "Auditorio Central",
+      "address": "Carrera 7 # 123-45",
+      "city": "Bogotá",
+      "startAt": "2026-06-07T10:00:00",
+      "endAt": "2026-06-07T13:00:00",
+      "capacity": 40,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 17,
+      "name": "Sara Montoya",
+      "email": "sara@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CANCELLED",
+    "qrToken": "03a1a99a-eb5f-4110-aff8-4d8daf84b591",
+    "cancelledAt": "2026-05-29T08:53:57.668279",
+    "checkedInAt": null
+  },
+  {
+    "id": 33,
+    "event": {
+      "id": 3,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 2,
+        "name": "Diseño"
+      },
+      "title": "UX/UI para Developers",
+      "description": "Principios de diseño aplicados a productos web.",
+      "venue": "Auditorio Central",
+      "address": "Carrera 7 # 123-45",
+      "city": "Bogotá",
+      "startAt": "2026-06-07T10:00:00",
+      "endAt": "2026-06-07T13:00:00",
+      "capacity": 40,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 18,
+      "name": "Miguel Ángel",
+      "email": "miguel@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "54ce15d5-1219-468e-8bbe-6281ea594616",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.668279"
+  },
+  {
+    "id": 34,
+    "event": {
+      "id": 4,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Git & GitHub Flujo Profesional",
+      "description": "Branching, PRs y code review.",
+      "venue": "Sede Norte",
+      "address": "Av. 5 # 55-10",
+      "city": "Cali",
+      "startAt": "2026-06-09T14:00:00",
+      "endAt": "2026-06-09T17:00:00",
+      "capacity": 35,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 6,
+      "name": "Sofía Restrepo",
+      "email": "sofia@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "332dd880-f827-4b9c-bc34-1a239dee46e5",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.668279"
+  },
+  {
+    "id": 35,
+    "event": {
+      "id": 4,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Git & GitHub Flujo Profesional",
+      "description": "Branching, PRs y code review.",
+      "venue": "Sede Norte",
+      "address": "Av. 5 # 55-10",
+      "city": "Cali",
+      "startAt": "2026-06-09T14:00:00",
+      "endAt": "2026-06-09T17:00:00",
+      "capacity": 35,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 7,
+      "name": "Daniel Pérez",
+      "email": "daniel@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "0c99304f-9e51-40b5-a69a-075612d90c34",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 36,
+    "event": {
+      "id": 4,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Git & GitHub Flujo Profesional",
+      "description": "Branching, PRs y code review.",
+      "venue": "Sede Norte",
+      "address": "Av. 5 # 55-10",
+      "city": "Cali",
+      "startAt": "2026-06-09T14:00:00",
+      "endAt": "2026-06-09T17:00:00",
+      "capacity": 35,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 8,
+      "name": "Valentina Ruiz",
+      "email": "valentina@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "45019e7b-c989-47c6-836b-c9e4f2507746",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 37,
+    "event": {
+      "id": 4,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Git & GitHub Flujo Profesional",
+      "description": "Branching, PRs y code review.",
+      "venue": "Sede Norte",
+      "address": "Av. 5 # 55-10",
+      "city": "Cali",
+      "startAt": "2026-06-09T14:00:00",
+      "endAt": "2026-06-09T17:00:00",
+      "capacity": 35,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 9,
+      "name": "Camila Moreno",
+      "email": "camila@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "16a0a673-6f17-4d7e-aad4-b502626a003b",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.669283"
+  },
+  {
+    "id": 38,
+    "event": {
+      "id": 4,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Git & GitHub Flujo Profesional",
+      "description": "Branching, PRs y code review.",
+      "venue": "Sede Norte",
+      "address": "Av. 5 # 55-10",
+      "city": "Cali",
+      "startAt": "2026-06-09T14:00:00",
+      "endAt": "2026-06-09T17:00:00",
+      "capacity": 35,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 10,
+      "name": "Andrés Cano",
+      "email": "andres@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CANCELLED",
+    "qrToken": "28b93ca5-4997-4fdd-86ee-efc89e011ead",
+    "cancelledAt": "2026-05-29T08:53:57.669283",
+    "checkedInAt": null
+  },
+  {
+    "id": 39,
+    "event": {
+      "id": 4,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Git & GitHub Flujo Profesional",
+      "description": "Branching, PRs y code review.",
+      "venue": "Sede Norte",
+      "address": "Av. 5 # 55-10",
+      "city": "Cali",
+      "startAt": "2026-06-09T14:00:00",
+      "endAt": "2026-06-09T17:00:00",
+      "capacity": 35,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 11,
+      "name": "Isabella Mejía",
+      "email": "isabella@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "3c964fba-eb49-465d-b974-e74289e8a573",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 40,
+    "event": {
+      "id": 4,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Git & GitHub Flujo Profesional",
+      "description": "Branching, PRs y code review.",
+      "venue": "Sede Norte",
+      "address": "Av. 5 # 55-10",
+      "city": "Cali",
+      "startAt": "2026-06-09T14:00:00",
+      "endAt": "2026-06-09T17:00:00",
+      "capacity": 35,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 12,
+      "name": "Juan Esteban",
+      "email": "juan@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "dfd87afa-8475-429a-9f20-318d164f2429",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.669283"
+  },
+  {
+    "id": 41,
+    "event": {
+      "id": 4,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Git & GitHub Flujo Profesional",
+      "description": "Branching, PRs y code review.",
+      "venue": "Sede Norte",
+      "address": "Av. 5 # 55-10",
+      "city": "Cali",
+      "startAt": "2026-06-09T14:00:00",
+      "endAt": "2026-06-09T17:00:00",
+      "capacity": 35,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 13,
+      "name": "Mariana Ospina",
+      "email": "mariana@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "9310b33b-b90e-4aa1-bd38-284c8a1fdcea",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 42,
+    "event": {
+      "id": 4,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Git & GitHub Flujo Profesional",
+      "description": "Branching, PRs y code review.",
+      "venue": "Sede Norte",
+      "address": "Av. 5 # 55-10",
+      "city": "Cali",
+      "startAt": "2026-06-09T14:00:00",
+      "endAt": "2026-06-09T17:00:00",
+      "capacity": 35,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 14,
+      "name": "Nicolás Herrera",
+      "email": "nicolas@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "7ee86870-0430-4ef8-a4f5-04e4532fd8c6",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 43,
+    "event": {
+      "id": 4,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Git & GitHub Flujo Profesional",
+      "description": "Branching, PRs y code review.",
+      "venue": "Sede Norte",
+      "address": "Av. 5 # 55-10",
+      "city": "Cali",
+      "startAt": "2026-06-09T14:00:00",
+      "endAt": "2026-06-09T17:00:00",
+      "capacity": 35,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 15,
+      "name": "Paula Sánchez",
+      "email": "paula@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "036d808b-b96b-47b9-a018-af7893b1baf4",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.670281"
+  },
+  {
+    "id": 44,
+    "event": {
+      "id": 4,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Git & GitHub Flujo Profesional",
+      "description": "Branching, PRs y code review.",
+      "venue": "Sede Norte",
+      "address": "Av. 5 # 55-10",
+      "city": "Cali",
+      "startAt": "2026-06-09T14:00:00",
+      "endAt": "2026-06-09T17:00:00",
+      "capacity": 35,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 16,
+      "name": "Samuel Ríos",
+      "email": "samuel@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "1576d5ab-37ee-4ed6-88c9-fa34dee4e533",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 45,
+    "event": {
+      "id": 4,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Git & GitHub Flujo Profesional",
+      "description": "Branching, PRs y code review.",
+      "venue": "Sede Norte",
+      "address": "Av. 5 # 55-10",
+      "city": "Cali",
+      "startAt": "2026-06-09T14:00:00",
+      "endAt": "2026-06-09T17:00:00",
+      "capacity": 35,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 17,
+      "name": "Sara Montoya",
+      "email": "sara@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CANCELLED",
+    "qrToken": "4cbec01e-79ef-49e8-b020-a4c4a3a33e5a",
+    "cancelledAt": "2026-05-29T08:53:57.670281",
+    "checkedInAt": null
+  },
+  {
+    "id": 46,
+    "event": {
+      "id": 4,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Git & GitHub Flujo Profesional",
+      "description": "Branching, PRs y code review.",
+      "venue": "Sede Norte",
+      "address": "Av. 5 # 55-10",
+      "city": "Cali",
+      "startAt": "2026-06-09T14:00:00",
+      "endAt": "2026-06-09T17:00:00",
+      "capacity": 35,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 18,
+      "name": "Miguel Ángel",
+      "email": "miguel@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "340eb714-736e-47d0-8732-5a71b07ff693",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.670281"
+  },
+  {
+    "id": 47,
+    "event": {
+      "id": 4,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Git & GitHub Flujo Profesional",
+      "description": "Branching, PRs y code review.",
+      "venue": "Sede Norte",
+      "address": "Av. 5 # 55-10",
+      "city": "Cali",
+      "startAt": "2026-06-09T14:00:00",
+      "endAt": "2026-06-09T17:00:00",
+      "capacity": 35,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 19,
+      "name": "Ana María",
+      "email": "ana@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "1c8843ea-64dd-4652-a6a0-32a71934e025",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 48,
+    "event": {
+      "id": 4,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Git & GitHub Flujo Profesional",
+      "description": "Branching, PRs y code review.",
+      "venue": "Sede Norte",
+      "address": "Av. 5 # 55-10",
+      "city": "Cali",
+      "startAt": "2026-06-09T14:00:00",
+      "endAt": "2026-06-09T17:00:00",
+      "capacity": 35,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 20,
+      "name": "Tomás Vélez",
+      "email": "tomas@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "165842c1-8c5c-415a-bbd7-b68f1c9e6b75",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 49,
+    "event": {
+      "id": 4,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Git & GitHub Flujo Profesional",
+      "description": "Branching, PRs y code review.",
+      "venue": "Sede Norte",
+      "address": "Av. 5 # 55-10",
+      "city": "Cali",
+      "startAt": "2026-06-09T14:00:00",
+      "endAt": "2026-06-09T17:00:00",
+      "capacity": 35,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 21,
+      "name": "Luciana Castro",
+      "email": "luciana@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "7068f945-feeb-4ef1-94ea-92b41b3c8681",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.670281"
+  },
+  {
+    "id": 50,
+    "event": {
+      "id": 4,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 1,
+        "name": "Programación"
+      },
+      "title": "Git & GitHub Flujo Profesional",
+      "description": "Branching, PRs y code review.",
+      "venue": "Sede Norte",
+      "address": "Av. 5 # 55-10",
+      "city": "Cali",
+      "startAt": "2026-06-09T14:00:00",
+      "endAt": "2026-06-09T17:00:00",
+      "capacity": 35,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 22,
+      "name": "Felipe Gómez",
+      "email": "felipe@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "fb6ab8ed-8968-493b-bb85-abbaf51f3fb9",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 51,
+    "event": {
+      "id": 5,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 3,
+        "name": "Negocios"
+      },
+      "title": "Pitch de Startups",
+      "description": "De idea a negocio validable.",
+      "venue": "Cámara de Comercio",
+      "address": "Centro, Calle 30 # 10-20",
+      "city": "Barranquilla",
+      "startAt": "2026-06-11T09:30:00",
+      "endAt": "2026-06-11T11:30:00",
+      "capacity": 60,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 7,
+      "name": "Daniel Pérez",
+      "email": "daniel@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "a041a810-7250-429c-bb51-d2b78a08b15c",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 52,
+    "event": {
+      "id": 5,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 3,
+        "name": "Negocios"
+      },
+      "title": "Pitch de Startups",
+      "description": "De idea a negocio validable.",
+      "venue": "Cámara de Comercio",
+      "address": "Centro, Calle 30 # 10-20",
+      "city": "Barranquilla",
+      "startAt": "2026-06-11T09:30:00",
+      "endAt": "2026-06-11T11:30:00",
+      "capacity": 60,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 8,
+      "name": "Valentina Ruiz",
+      "email": "valentina@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "3c53e86c-e77f-44c4-9b99-bcb1391cafaf",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 53,
+    "event": {
+      "id": 5,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 3,
+        "name": "Negocios"
+      },
+      "title": "Pitch de Startups",
+      "description": "De idea a negocio validable.",
+      "venue": "Cámara de Comercio",
+      "address": "Centro, Calle 30 # 10-20",
+      "city": "Barranquilla",
+      "startAt": "2026-06-11T09:30:00",
+      "endAt": "2026-06-11T11:30:00",
+      "capacity": 60,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 9,
+      "name": "Camila Moreno",
+      "email": "camila@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "68434bee-6140-4c61-a9f4-9f6d83968ba0",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.671282"
+  },
+  {
+    "id": 54,
+    "event": {
+      "id": 5,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 3,
+        "name": "Negocios"
+      },
+      "title": "Pitch de Startups",
+      "description": "De idea a negocio validable.",
+      "venue": "Cámara de Comercio",
+      "address": "Centro, Calle 30 # 10-20",
+      "city": "Barranquilla",
+      "startAt": "2026-06-11T09:30:00",
+      "endAt": "2026-06-11T11:30:00",
+      "capacity": 60,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 10,
+      "name": "Andrés Cano",
+      "email": "andres@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CANCELLED",
+    "qrToken": "5747002b-c1fd-4083-aeec-c67cb6da109f",
+    "cancelledAt": "2026-05-29T08:53:57.671282",
+    "checkedInAt": null
+  },
+  {
+    "id": 55,
+    "event": {
+      "id": 5,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 3,
+        "name": "Negocios"
+      },
+      "title": "Pitch de Startups",
+      "description": "De idea a negocio validable.",
+      "venue": "Cámara de Comercio",
+      "address": "Centro, Calle 30 # 10-20",
+      "city": "Barranquilla",
+      "startAt": "2026-06-11T09:30:00",
+      "endAt": "2026-06-11T11:30:00",
+      "capacity": 60,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 11,
+      "name": "Isabella Mejía",
+      "email": "isabella@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "af3e3b38-a31e-403e-9d46-561aa848bff1",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 56,
+    "event": {
+      "id": 5,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 3,
+        "name": "Negocios"
+      },
+      "title": "Pitch de Startups",
+      "description": "De idea a negocio validable.",
+      "venue": "Cámara de Comercio",
+      "address": "Centro, Calle 30 # 10-20",
+      "city": "Barranquilla",
+      "startAt": "2026-06-11T09:30:00",
+      "endAt": "2026-06-11T11:30:00",
+      "capacity": 60,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 12,
+      "name": "Juan Esteban",
+      "email": "juan@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "6c7a2b10-1cb8-49ca-a9aa-82c20b3676ca",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.671282"
+  },
+  {
+    "id": 57,
+    "event": {
+      "id": 5,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 3,
+        "name": "Negocios"
+      },
+      "title": "Pitch de Startups",
+      "description": "De idea a negocio validable.",
+      "venue": "Cámara de Comercio",
+      "address": "Centro, Calle 30 # 10-20",
+      "city": "Barranquilla",
+      "startAt": "2026-06-11T09:30:00",
+      "endAt": "2026-06-11T11:30:00",
+      "capacity": 60,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 13,
+      "name": "Mariana Ospina",
+      "email": "mariana@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "97dfb255-d153-48e3-ba27-a1ed63d87016",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 58,
+    "event": {
+      "id": 5,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 3,
+        "name": "Negocios"
+      },
+      "title": "Pitch de Startups",
+      "description": "De idea a negocio validable.",
+      "venue": "Cámara de Comercio",
+      "address": "Centro, Calle 30 # 10-20",
+      "city": "Barranquilla",
+      "startAt": "2026-06-11T09:30:00",
+      "endAt": "2026-06-11T11:30:00",
+      "capacity": 60,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 14,
+      "name": "Nicolás Herrera",
+      "email": "nicolas@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "5dda351c-65cc-4e80-940a-b4505bb29158",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 59,
+    "event": {
+      "id": 5,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 3,
+        "name": "Negocios"
+      },
+      "title": "Pitch de Startups",
+      "description": "De idea a negocio validable.",
+      "venue": "Cámara de Comercio",
+      "address": "Centro, Calle 30 # 10-20",
+      "city": "Barranquilla",
+      "startAt": "2026-06-11T09:30:00",
+      "endAt": "2026-06-11T11:30:00",
+      "capacity": 60,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 15,
+      "name": "Paula Sánchez",
+      "email": "paula@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "5d48a504-0423-4963-abf3-21cfe55d2397",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.671282"
+  },
+  {
+    "id": 60,
+    "event": {
+      "id": 5,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 3,
+        "name": "Negocios"
+      },
+      "title": "Pitch de Startups",
+      "description": "De idea a negocio validable.",
+      "venue": "Cámara de Comercio",
+      "address": "Centro, Calle 30 # 10-20",
+      "city": "Barranquilla",
+      "startAt": "2026-06-11T09:30:00",
+      "endAt": "2026-06-11T11:30:00",
+      "capacity": 60,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 16,
+      "name": "Samuel Ríos",
+      "email": "samuel@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "be53d761-8deb-4f81-a428-9bf8954b8f6c",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 61,
+    "event": {
+      "id": 6,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 4,
+        "name": "Data / Analítica"
+      },
+      "title": "Pandas para Análisis Exploratorio",
+      "description": "Limpieza, describe(), query() y groupby().",
+      "venue": "Laboratorio de Sistemas",
+      "address": "Calle 45 # 8-12",
+      "city": "Cartagena",
+      "startAt": "2026-06-14T08:00:00",
+      "endAt": "2026-06-14T11:00:00",
+      "capacity": 25,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 8,
+      "name": "Valentina Ruiz",
+      "email": "valentina@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "8aa9465c-7429-4f58-87ca-c44cf415e938",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 62,
+    "event": {
+      "id": 6,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 4,
+        "name": "Data / Analítica"
+      },
+      "title": "Pandas para Análisis Exploratorio",
+      "description": "Limpieza, describe(), query() y groupby().",
+      "venue": "Laboratorio de Sistemas",
+      "address": "Calle 45 # 8-12",
+      "city": "Cartagena",
+      "startAt": "2026-06-14T08:00:00",
+      "endAt": "2026-06-14T11:00:00",
+      "capacity": 25,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 9,
+      "name": "Camila Moreno",
+      "email": "camila@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "d0a4221e-d583-4df9-b235-a1aee6cb9369",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.671282"
+  },
+  {
+    "id": 63,
+    "event": {
+      "id": 6,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 4,
+        "name": "Data / Analítica"
+      },
+      "title": "Pandas para Análisis Exploratorio",
+      "description": "Limpieza, describe(), query() y groupby().",
+      "venue": "Laboratorio de Sistemas",
+      "address": "Calle 45 # 8-12",
+      "city": "Cartagena",
+      "startAt": "2026-06-14T08:00:00",
+      "endAt": "2026-06-14T11:00:00",
+      "capacity": 25,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 10,
+      "name": "Andrés Cano",
+      "email": "andres@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CANCELLED",
+    "qrToken": "8ff0ea9e-898c-45c6-b013-b663dcef95e0",
+    "cancelledAt": "2026-05-29T08:53:57.671282",
+    "checkedInAt": null
+  },
+  {
+    "id": 64,
+    "event": {
+      "id": 6,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 4,
+        "name": "Data / Analítica"
+      },
+      "title": "Pandas para Análisis Exploratorio",
+      "description": "Limpieza, describe(), query() y groupby().",
+      "venue": "Laboratorio de Sistemas",
+      "address": "Calle 45 # 8-12",
+      "city": "Cartagena",
+      "startAt": "2026-06-14T08:00:00",
+      "endAt": "2026-06-14T11:00:00",
+      "capacity": 25,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 11,
+      "name": "Isabella Mejía",
+      "email": "isabella@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "58d0bb92-6e80-4eae-b67d-9fee13b9ee95",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 65,
+    "event": {
+      "id": 6,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 4,
+        "name": "Data / Analítica"
+      },
+      "title": "Pandas para Análisis Exploratorio",
+      "description": "Limpieza, describe(), query() y groupby().",
+      "venue": "Laboratorio de Sistemas",
+      "address": "Calle 45 # 8-12",
+      "city": "Cartagena",
+      "startAt": "2026-06-14T08:00:00",
+      "endAt": "2026-06-14T11:00:00",
+      "capacity": 25,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 12,
+      "name": "Juan Esteban",
+      "email": "juan@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "57eab8a4-4202-43f7-bb90-dd6c7065ae53",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.671282"
+  },
+  {
+    "id": 66,
+    "event": {
+      "id": 6,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 4,
+        "name": "Data / Analítica"
+      },
+      "title": "Pandas para Análisis Exploratorio",
+      "description": "Limpieza, describe(), query() y groupby().",
+      "venue": "Laboratorio de Sistemas",
+      "address": "Calle 45 # 8-12",
+      "city": "Cartagena",
+      "startAt": "2026-06-14T08:00:00",
+      "endAt": "2026-06-14T11:00:00",
+      "capacity": 25,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 13,
+      "name": "Mariana Ospina",
+      "email": "mariana@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "cc308f0d-c28c-4561-be97-30e37be744b6",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 67,
+    "event": {
+      "id": 6,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 4,
+        "name": "Data / Analítica"
+      },
+      "title": "Pandas para Análisis Exploratorio",
+      "description": "Limpieza, describe(), query() y groupby().",
+      "venue": "Laboratorio de Sistemas",
+      "address": "Calle 45 # 8-12",
+      "city": "Cartagena",
+      "startAt": "2026-06-14T08:00:00",
+      "endAt": "2026-06-14T11:00:00",
+      "capacity": 25,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 14,
+      "name": "Nicolás Herrera",
+      "email": "nicolas@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "1bddca1e-2c70-4de6-83cc-46e6b8aac8e4",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 68,
+    "event": {
+      "id": 6,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 4,
+        "name": "Data / Analítica"
+      },
+      "title": "Pandas para Análisis Exploratorio",
+      "description": "Limpieza, describe(), query() y groupby().",
+      "venue": "Laboratorio de Sistemas",
+      "address": "Calle 45 # 8-12",
+      "city": "Cartagena",
+      "startAt": "2026-06-14T08:00:00",
+      "endAt": "2026-06-14T11:00:00",
+      "capacity": 25,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 15,
+      "name": "Paula Sánchez",
+      "email": "paula@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "d913a4ed-3dbb-4531-b040-5cb455f18d9f",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.672282"
+  },
+  {
+    "id": 69,
+    "event": {
+      "id": 6,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 4,
+        "name": "Data / Analítica"
+      },
+      "title": "Pandas para Análisis Exploratorio",
+      "description": "Limpieza, describe(), query() y groupby().",
+      "venue": "Laboratorio de Sistemas",
+      "address": "Calle 45 # 8-12",
+      "city": "Cartagena",
+      "startAt": "2026-06-14T08:00:00",
+      "endAt": "2026-06-14T11:00:00",
+      "capacity": 25,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 16,
+      "name": "Samuel Ríos",
+      "email": "samuel@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "e4d87ba3-c979-4ebb-84c4-35db4943b0c2",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 70,
+    "event": {
+      "id": 6,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 4,
+        "name": "Data / Analítica"
+      },
+      "title": "Pandas para Análisis Exploratorio",
+      "description": "Limpieza, describe(), query() y groupby().",
+      "venue": "Laboratorio de Sistemas",
+      "address": "Calle 45 # 8-12",
+      "city": "Cartagena",
+      "startAt": "2026-06-14T08:00:00",
+      "endAt": "2026-06-14T11:00:00",
+      "capacity": 25,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 17,
+      "name": "Sara Montoya",
+      "email": "sara@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CANCELLED",
+    "qrToken": "7483922e-4c50-4370-89fa-aa727b74b250",
+    "cancelledAt": "2026-05-29T08:53:57.672282",
+    "checkedInAt": null
+  },
+  {
+    "id": 71,
+    "event": {
+      "id": 6,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 4,
+        "name": "Data / Analítica"
+      },
+      "title": "Pandas para Análisis Exploratorio",
+      "description": "Limpieza, describe(), query() y groupby().",
+      "venue": "Laboratorio de Sistemas",
+      "address": "Calle 45 # 8-12",
+      "city": "Cartagena",
+      "startAt": "2026-06-14T08:00:00",
+      "endAt": "2026-06-14T11:00:00",
+      "capacity": 25,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 18,
+      "name": "Miguel Ángel",
+      "email": "miguel@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "02e211e9-692b-4bd5-8f77-1d797c3b875f",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.672282"
+  },
+  {
+    "id": 72,
+    "event": {
+      "id": 6,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 4,
+        "name": "Data / Analítica"
+      },
+      "title": "Pandas para Análisis Exploratorio",
+      "description": "Limpieza, describe(), query() y groupby().",
+      "venue": "Laboratorio de Sistemas",
+      "address": "Calle 45 # 8-12",
+      "city": "Cartagena",
+      "startAt": "2026-06-14T08:00:00",
+      "endAt": "2026-06-14T11:00:00",
+      "capacity": 25,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 19,
+      "name": "Ana María",
+      "email": "ana@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "0a921f9a-813a-4003-84de-5a8796a11847",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 73,
+    "event": {
+      "id": 6,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 4,
+        "name": "Data / Analítica"
+      },
+      "title": "Pandas para Análisis Exploratorio",
+      "description": "Limpieza, describe(), query() y groupby().",
+      "venue": "Laboratorio de Sistemas",
+      "address": "Calle 45 # 8-12",
+      "city": "Cartagena",
+      "startAt": "2026-06-14T08:00:00",
+      "endAt": "2026-06-14T11:00:00",
+      "capacity": 25,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 20,
+      "name": "Tomás Vélez",
+      "email": "tomas@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "c9820077-daa0-4a11-943f-cc1fecce942d",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 74,
+    "event": {
+      "id": 7,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 5,
+        "name": "Inteligencia Artificial"
+      },
+      "title": "IA Generativa aplicada a Proyectos",
+      "description": "Casos de uso reales con IA generativa.",
+      "venue": "Centro de Innovación",
+      "address": "Av. Circunvalar # 12-44",
+      "city": "Pereira",
+      "startAt": "2026-06-17T16:00:00",
+      "endAt": "2026-06-17T19:00:00",
+      "capacity": 45,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 9,
+      "name": "Camila Moreno",
+      "email": "camila@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "26c95f1f-c5a9-4539-a7d7-0dfcffdc39f6",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.672282"
+  },
+  {
+    "id": 75,
+    "event": {
+      "id": 7,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 5,
+        "name": "Inteligencia Artificial"
+      },
+      "title": "IA Generativa aplicada a Proyectos",
+      "description": "Casos de uso reales con IA generativa.",
+      "venue": "Centro de Innovación",
+      "address": "Av. Circunvalar # 12-44",
+      "city": "Pereira",
+      "startAt": "2026-06-17T16:00:00",
+      "endAt": "2026-06-17T19:00:00",
+      "capacity": 45,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 10,
+      "name": "Andrés Cano",
+      "email": "andres@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CANCELLED",
+    "qrToken": "7b23f572-ee37-437f-9c0c-1bca2b66163b",
+    "cancelledAt": "2026-05-29T08:53:57.672282",
+    "checkedInAt": null
+  },
+  {
+    "id": 76,
+    "event": {
+      "id": 7,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 5,
+        "name": "Inteligencia Artificial"
+      },
+      "title": "IA Generativa aplicada a Proyectos",
+      "description": "Casos de uso reales con IA generativa.",
+      "venue": "Centro de Innovación",
+      "address": "Av. Circunvalar # 12-44",
+      "city": "Pereira",
+      "startAt": "2026-06-17T16:00:00",
+      "endAt": "2026-06-17T19:00:00",
+      "capacity": 45,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 11,
+      "name": "Isabella Mejía",
+      "email": "isabella@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "fefca7a0-d32c-4e6a-b635-57c12db4f09c",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 77,
+    "event": {
+      "id": 7,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 5,
+        "name": "Inteligencia Artificial"
+      },
+      "title": "IA Generativa aplicada a Proyectos",
+      "description": "Casos de uso reales con IA generativa.",
+      "venue": "Centro de Innovación",
+      "address": "Av. Circunvalar # 12-44",
+      "city": "Pereira",
+      "startAt": "2026-06-17T16:00:00",
+      "endAt": "2026-06-17T19:00:00",
+      "capacity": 45,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 12,
+      "name": "Juan Esteban",
+      "email": "juan@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "fedf8a91-b8c5-472e-8e72-82439c03599d",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.672282"
+  },
+  {
+    "id": 78,
+    "event": {
+      "id": 7,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 5,
+        "name": "Inteligencia Artificial"
+      },
+      "title": "IA Generativa aplicada a Proyectos",
+      "description": "Casos de uso reales con IA generativa.",
+      "venue": "Centro de Innovación",
+      "address": "Av. Circunvalar # 12-44",
+      "city": "Pereira",
+      "startAt": "2026-06-17T16:00:00",
+      "endAt": "2026-06-17T19:00:00",
+      "capacity": 45,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 13,
+      "name": "Mariana Ospina",
+      "email": "mariana@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "6710252e-dfe0-4eee-b330-148154577f62",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 79,
+    "event": {
+      "id": 7,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 5,
+        "name": "Inteligencia Artificial"
+      },
+      "title": "IA Generativa aplicada a Proyectos",
+      "description": "Casos de uso reales con IA generativa.",
+      "venue": "Centro de Innovación",
+      "address": "Av. Circunvalar # 12-44",
+      "city": "Pereira",
+      "startAt": "2026-06-17T16:00:00",
+      "endAt": "2026-06-17T19:00:00",
+      "capacity": 45,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 14,
+      "name": "Nicolás Herrera",
+      "email": "nicolas@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "e686c57d-bbec-4fc9-837d-c4032363f218",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 80,
+    "event": {
+      "id": 7,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 5,
+        "name": "Inteligencia Artificial"
+      },
+      "title": "IA Generativa aplicada a Proyectos",
+      "description": "Casos de uso reales con IA generativa.",
+      "venue": "Centro de Innovación",
+      "address": "Av. Circunvalar # 12-44",
+      "city": "Pereira",
+      "startAt": "2026-06-17T16:00:00",
+      "endAt": "2026-06-17T19:00:00",
+      "capacity": 45,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 15,
+      "name": "Paula Sánchez",
+      "email": "paula@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "432d82c6-6cb3-49c0-b97b-694ed5746d3b",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.673279"
+  },
+  {
+    "id": 81,
+    "event": {
+      "id": 7,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 5,
+        "name": "Inteligencia Artificial"
+      },
+      "title": "IA Generativa aplicada a Proyectos",
+      "description": "Casos de uso reales con IA generativa.",
+      "venue": "Centro de Innovación",
+      "address": "Av. Circunvalar # 12-44",
+      "city": "Pereira",
+      "startAt": "2026-06-17T16:00:00",
+      "endAt": "2026-06-17T19:00:00",
+      "capacity": 45,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 16,
+      "name": "Samuel Ríos",
+      "email": "samuel@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "e35a7a2b-09c6-4d61-863d-cf62654f14b7",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 82,
+    "event": {
+      "id": 7,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 5,
+        "name": "Inteligencia Artificial"
+      },
+      "title": "IA Generativa aplicada a Proyectos",
+      "description": "Casos de uso reales con IA generativa.",
+      "venue": "Centro de Innovación",
+      "address": "Av. Circunvalar # 12-44",
+      "city": "Pereira",
+      "startAt": "2026-06-17T16:00:00",
+      "endAt": "2026-06-17T19:00:00",
+      "capacity": 45,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 17,
+      "name": "Sara Montoya",
+      "email": "sara@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CANCELLED",
+    "qrToken": "5fb9ecf0-d0d3-482f-8479-39f63dc8f0a9",
+    "cancelledAt": "2026-05-29T08:53:57.673279",
+    "checkedInAt": null
+  },
+  {
+    "id": 83,
+    "event": {
+      "id": 7,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 5,
+        "name": "Inteligencia Artificial"
+      },
+      "title": "IA Generativa aplicada a Proyectos",
+      "description": "Casos de uso reales con IA generativa.",
+      "venue": "Centro de Innovación",
+      "address": "Av. Circunvalar # 12-44",
+      "city": "Pereira",
+      "startAt": "2026-06-17T16:00:00",
+      "endAt": "2026-06-17T19:00:00",
+      "capacity": 45,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 18,
+      "name": "Miguel Ángel",
+      "email": "miguel@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "c26e35ea-4e1d-41dd-929b-f1dea78b162e",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.673279"
+  },
+  {
+    "id": 84,
+    "event": {
+      "id": 7,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 5,
+        "name": "Inteligencia Artificial"
+      },
+      "title": "IA Generativa aplicada a Proyectos",
+      "description": "Casos de uso reales con IA generativa.",
+      "venue": "Centro de Innovación",
+      "address": "Av. Circunvalar # 12-44",
+      "city": "Pereira",
+      "startAt": "2026-06-17T16:00:00",
+      "endAt": "2026-06-17T19:00:00",
+      "capacity": 45,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 19,
+      "name": "Ana María",
+      "email": "ana@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "9ffdbe33-ad36-417a-b114-87fb42c76141",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 85,
+    "event": {
+      "id": 7,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 5,
+        "name": "Inteligencia Artificial"
+      },
+      "title": "IA Generativa aplicada a Proyectos",
+      "description": "Casos de uso reales con IA generativa.",
+      "venue": "Centro de Innovación",
+      "address": "Av. Circunvalar # 12-44",
+      "city": "Pereira",
+      "startAt": "2026-06-17T16:00:00",
+      "endAt": "2026-06-17T19:00:00",
+      "capacity": 45,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 20,
+      "name": "Tomás Vélez",
+      "email": "tomas@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "bc153178-bad3-4e9c-9cac-e1726f534b28",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 86,
+    "event": {
+      "id": 7,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 5,
+        "name": "Inteligencia Artificial"
+      },
+      "title": "IA Generativa aplicada a Proyectos",
+      "description": "Casos de uso reales con IA generativa.",
+      "venue": "Centro de Innovación",
+      "address": "Av. Circunvalar # 12-44",
+      "city": "Pereira",
+      "startAt": "2026-06-17T16:00:00",
+      "endAt": "2026-06-17T19:00:00",
+      "capacity": 45,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 21,
+      "name": "Luciana Castro",
+      "email": "luciana@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "f44b1d88-6b44-47ae-82ba-cbe63a070b92",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.673279"
+  },
+  {
+    "id": 87,
+    "event": {
+      "id": 7,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 5,
+        "name": "Inteligencia Artificial"
+      },
+      "title": "IA Generativa aplicada a Proyectos",
+      "description": "Casos de uso reales con IA generativa.",
+      "venue": "Centro de Innovación",
+      "address": "Av. Circunvalar # 12-44",
+      "city": "Pereira",
+      "startAt": "2026-06-17T16:00:00",
+      "endAt": "2026-06-17T19:00:00",
+      "capacity": 45,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 22,
+      "name": "Felipe Gómez",
+      "email": "felipe@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "dc3c3fac-c63d-460d-b034-25f05b44f883",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 88,
+    "event": {
+      "id": 7,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 5,
+        "name": "Inteligencia Artificial"
+      },
+      "title": "IA Generativa aplicada a Proyectos",
+      "description": "Casos de uso reales con IA generativa.",
+      "venue": "Centro de Innovación",
+      "address": "Av. Circunvalar # 12-44",
+      "city": "Pereira",
+      "startAt": "2026-06-17T16:00:00",
+      "endAt": "2026-06-17T19:00:00",
+      "capacity": 45,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 3,
+      "name": "Asistente Demo",
+      "email": "attendee@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "6bc8d01b-e0c6-428e-bc5b-335ee6b68ec8",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 89,
+    "event": {
+      "id": 7,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 5,
+        "name": "Inteligencia Artificial"
+      },
+      "title": "IA Generativa aplicada a Proyectos",
+      "description": "Casos de uso reales con IA generativa.",
+      "venue": "Centro de Innovación",
+      "address": "Av. Circunvalar # 12-44",
+      "city": "Pereira",
+      "startAt": "2026-06-17T16:00:00",
+      "endAt": "2026-06-17T19:00:00",
+      "capacity": 45,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 4,
+      "name": "Laura Gómez",
+      "email": "laura@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CANCELLED",
+    "qrToken": "854bff22-4cff-4da6-8282-8ea7ec7c4de1",
+    "cancelledAt": "2026-05-29T08:53:57.673279",
+    "checkedInAt": null
+  },
+  {
+    "id": 90,
+    "event": {
+      "id": 8,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 6,
+        "name": "Marketing Digital"
+      },
+      "title": "Growth Marketing para Apps",
+      "description": "Métricas, adquisición y retención de usuarios.",
+      "venue": "Coworking Labs",
+      "address": "Cra 33 # 22-15",
+      "city": "Bucaramanga",
+      "startAt": "2026-06-19T10:00:00",
+      "endAt": "2026-06-19T12:00:00",
+      "capacity": 32,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 10,
+      "name": "Andrés Cano",
+      "email": "andres@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CANCELLED",
+    "qrToken": "6fe23a7d-fa8e-4482-b078-1fad7c1b400a",
+    "cancelledAt": "2026-05-29T08:53:57.673279",
+    "checkedInAt": null
+  },
+  {
+    "id": 91,
+    "event": {
+      "id": 8,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 6,
+        "name": "Marketing Digital"
+      },
+      "title": "Growth Marketing para Apps",
+      "description": "Métricas, adquisición y retención de usuarios.",
+      "venue": "Coworking Labs",
+      "address": "Cra 33 # 22-15",
+      "city": "Bucaramanga",
+      "startAt": "2026-06-19T10:00:00",
+      "endAt": "2026-06-19T12:00:00",
+      "capacity": 32,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 11,
+      "name": "Isabella Mejía",
+      "email": "isabella@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "3268678e-0b5b-444f-906a-05eb8cb3d861",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 92,
+    "event": {
+      "id": 8,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 6,
+        "name": "Marketing Digital"
+      },
+      "title": "Growth Marketing para Apps",
+      "description": "Métricas, adquisición y retención de usuarios.",
+      "venue": "Coworking Labs",
+      "address": "Cra 33 # 22-15",
+      "city": "Bucaramanga",
+      "startAt": "2026-06-19T10:00:00",
+      "endAt": "2026-06-19T12:00:00",
+      "capacity": 32,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 12,
+      "name": "Juan Esteban",
+      "email": "juan@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "4831b15f-d261-4e05-9826-89805795955e",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.673279"
+  },
+  {
+    "id": 93,
+    "event": {
+      "id": 8,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 6,
+        "name": "Marketing Digital"
+      },
+      "title": "Growth Marketing para Apps",
+      "description": "Métricas, adquisición y retención de usuarios.",
+      "venue": "Coworking Labs",
+      "address": "Cra 33 # 22-15",
+      "city": "Bucaramanga",
+      "startAt": "2026-06-19T10:00:00",
+      "endAt": "2026-06-19T12:00:00",
+      "capacity": 32,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 13,
+      "name": "Mariana Ospina",
+      "email": "mariana@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "be0ec3df-ab11-4169-b022-a30e0b0f21da",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 94,
+    "event": {
+      "id": 8,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 6,
+        "name": "Marketing Digital"
+      },
+      "title": "Growth Marketing para Apps",
+      "description": "Métricas, adquisición y retención de usuarios.",
+      "venue": "Coworking Labs",
+      "address": "Cra 33 # 22-15",
+      "city": "Bucaramanga",
+      "startAt": "2026-06-19T10:00:00",
+      "endAt": "2026-06-19T12:00:00",
+      "capacity": 32,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 14,
+      "name": "Nicolás Herrera",
+      "email": "nicolas@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "d534aabd-c334-4f0f-b025-ecef60ac7580",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 95,
+    "event": {
+      "id": 8,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 6,
+        "name": "Marketing Digital"
+      },
+      "title": "Growth Marketing para Apps",
+      "description": "Métricas, adquisición y retención de usuarios.",
+      "venue": "Coworking Labs",
+      "address": "Cra 33 # 22-15",
+      "city": "Bucaramanga",
+      "startAt": "2026-06-19T10:00:00",
+      "endAt": "2026-06-19T12:00:00",
+      "capacity": 32,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 15,
+      "name": "Paula Sánchez",
+      "email": "paula@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "92e89a42-05dd-435e-ab4e-259fef61d46b",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.674279"
+  },
+  {
+    "id": 96,
+    "event": {
+      "id": 8,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 6,
+        "name": "Marketing Digital"
+      },
+      "title": "Growth Marketing para Apps",
+      "description": "Métricas, adquisición y retención de usuarios.",
+      "venue": "Coworking Labs",
+      "address": "Cra 33 # 22-15",
+      "city": "Bucaramanga",
+      "startAt": "2026-06-19T10:00:00",
+      "endAt": "2026-06-19T12:00:00",
+      "capacity": 32,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 16,
+      "name": "Samuel Ríos",
+      "email": "samuel@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CONFIRMED",
+    "qrToken": "718454cd-ac57-425f-aee5-88f33f57e041",
+    "cancelledAt": null,
+    "checkedInAt": null
+  },
+  {
+    "id": 97,
+    "event": {
+      "id": 8,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 6,
+        "name": "Marketing Digital"
+      },
+      "title": "Growth Marketing para Apps",
+      "description": "Métricas, adquisición y retención de usuarios.",
+      "venue": "Coworking Labs",
+      "address": "Cra 33 # 22-15",
+      "city": "Bucaramanga",
+      "startAt": "2026-06-19T10:00:00",
+      "endAt": "2026-06-19T12:00:00",
+      "capacity": 32,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 17,
+      "name": "Sara Montoya",
+      "email": "sara@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CANCELLED",
+    "qrToken": "8484b0f9-d494-4b64-932d-2e191087c595",
+    "cancelledAt": "2026-05-29T08:53:57.674279",
+    "checkedInAt": null
+  },
+  {
+    "id": 98,
+    "event": {
+      "id": 8,
+      "organizer": {
+        "id": 2,
+        "name": "Organizador Demo",
+        "email": "organizer@tallerhub.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 6,
+        "name": "Marketing Digital"
+      },
+      "title": "Growth Marketing para Apps",
+      "description": "Métricas, adquisición y retención de usuarios.",
+      "venue": "Coworking Labs",
+      "address": "Cra 33 # 22-15",
+      "city": "Bucaramanga",
+      "startAt": "2026-06-19T10:00:00",
+      "endAt": "2026-06-19T12:00:00",
+      "capacity": 32,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 18,
+      "name": "Miguel Ángel",
+      "email": "miguel@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "b7795816-0848-4164-8636-98689f7b01f1",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T06:53:57.674279"
+  },
+  {
+    "id": 99,
+    "event": {
+      "id": 12,
+      "organizer": {
+        "id": 23,
+        "name": "Juan Jose",
+        "email": "juan@gmail.com",
+        "role": "ORGANIZER"
+      },
+      "category": null,
+      "title": "Torneo de futbol",
+      "description": null,
+      "venue": "Campus CESDE",
+      "address": null,
+      "city": "Medellin",
+      "startAt": "2000-12-21T11:11:00",
+      "endAt": "2001-09-01T11:11:00",
+      "capacity": 20,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 3,
+      "name": "Asistente Demo",
+      "email": "attendee@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "117ec93c-2f7c-4e72-9239-649642856110",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T09:09:58.265967"
+  },
+  {
+    "id": 100,
+    "event": {
+      "id": 13,
+      "organizer": {
+        "id": 23,
+        "name": "Juan Jose",
+        "email": "juan@gmail.com",
+        "role": "ORGANIZER"
+      },
+      "category": {
+        "id": 7,
+        "name": "Ocio"
+      },
+      "title": "Torneo de Basket",
+      "description": null,
+      "venue": "Campus CESDE",
+      "address": null,
+      "city": "Barranquilla",
+      "startAt": "1900-01-01T11:11:00",
+      "endAt": "1901-11-11T11:11:00",
+      "capacity": 20,
+      "status": "PUBLISHED"
+    },
+    "user": {
+      "id": 3,
+      "name": "Asistente Demo",
+      "email": "attendee@tallerhub.com",
+      "role": "ATTENDEE"
+    },
+    "status": "CHECKED_IN",
+    "qrToken": "715f45b8-ca07-43b1-911f-f1fbff7ecf1f",
+    "cancelledAt": null,
+    "checkedInAt": "2026-05-30T09:22:12.75593"
+  }
+]

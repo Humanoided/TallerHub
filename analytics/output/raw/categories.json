@@ -1,0 +1,30 @@
+[
+  {
+    "id": 4,
+    "name": "Data / Analítica"
+  },
+  {
+    "id": 2,
+    "name": "Diseño"
+  },
+  {
+    "id": 5,
+    "name": "Inteligencia Artificial"
+  },
+  {
+    "id": 6,
+    "name": "Marketing Digital"
+  },
+  {
+    "id": 3,
+    "name": "Negocios"
+  },
+  {
+    "id": 7,
+    "name": "Ocio"
+  },
+  {
+    "id": 1,
+    "name": "Programación"
+  }
+]

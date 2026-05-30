@@ -1,0 +1,140 @@
+[
+  {
+    "id": 1,
+    "name": "Admin Demo",
+    "email": "admin@tallerhub.com",
+    "role": "ADMIN"
+  },
+  {
+    "id": 2,
+    "name": "Organizador Demo",
+    "email": "organizer@tallerhub.com",
+    "role": "ORGANIZER"
+  },
+  {
+    "id": 3,
+    "name": "Asistente Demo",
+    "email": "attendee@tallerhub.com",
+    "role": "ATTENDEE"
+  },
+  {
+    "id": 4,
+    "name": "Laura Gómez",
+    "email": "laura@tallerhub.com",
+    "role": "ATTENDEE"
+  },
+  {
+    "id": 5,
+    "name": "Mateo Torres",
+    "email": "mateo@tallerhub.com",
+    "role": "ATTENDEE"
+  },
+  {
+    "id": 6,
+    "name": "Sofía Restrepo",
+    "email": "sofia@tallerhub.com",
+    "role": "ATTENDEE"
+  },
+  {
+    "id": 7,
+    "name": "Daniel Pérez",
+    "email": "daniel@tallerhub.com",
+    "role": "ATTENDEE"
+  },
+  {
+    "id": 8,
+    "name": "Valentina Ruiz",
+    "email": "valentina@tallerhub.com",
+    "role": "ATTENDEE"
+  },
+  {
+    "id": 9,
+    "name": "Camila Moreno",
+    "email": "camila@tallerhub.com",
+    "role": "ATTENDEE"
+  },
+  {
+    "id": 10,
+    "name": "Andrés Cano",
+    "email": "andres@tallerhub.com",
+    "role": "ATTENDEE"
+  },
+  {
+    "id": 11,
+    "name": "Isabella Mejía",
+    "email": "isabella@tallerhub.com",
+    "role": "ATTENDEE"
+  },
+  {
+    "id": 12,
+    "name": "Juan Esteban",
+    "email": "juan@tallerhub.com",
+    "role": "ATTENDEE"
+  },
+  {
+    "id": 13,
+    "name": "Mariana Ospina",
+    "email": "mariana@tallerhub.com",
+    "role": "ATTENDEE"
+  },
+  {
+    "id": 14,
+    "name": "Nicolás Herrera",
+    "email": "nicolas@tallerhub.com",
+    "role": "ATTENDEE"
+  },
+  {
+    "id": 15,
+    "name": "Paula Sánchez",
+    "email": "paula@tallerhub.com",
+    "role": "ATTENDEE"
+  },
+  {
+    "id": 16,
+    "name": "Samuel Ríos",
+    "email": "samuel@tallerhub.com",
+    "role": "ATTENDEE"
+  },
+  {
+    "id": 17,
+    "name": "Sara Montoya",
+    "email": "sara@tallerhub.com",
+    "role": "ATTENDEE"
+  },
+  {
+    "id": 18,
+    "name": "Miguel Ángel",
+    "email": "miguel@tallerhub.com",
+    "role": "ATTENDEE"
+  },
+  {
+    "id": 19,
+    "name": "Ana María",
+    "email": "ana@tallerhub.com",
+    "role": "ATTENDEE"
+  },
+  {
+    "id": 20,
+    "name": "Tomás Vélez",
+    "email": "tomas@tallerhub.com",
+    "role": "ATTENDEE"
+  },
+  {
+    "id": 21,
+    "name": "Luciana Castro",
+    "email": "luciana@tallerhub.com",
+    "role": "ATTENDEE"
+  },
+  {
+    "id": 22,
+    "name": "Felipe Gómez",
+    "email": "felipe@tallerhub.com",
+    "role": "ATTENDEE"
+  },
+  {
+    "id": 23,
+    "name": "Juan Jose",
+    "email": "juan@gmail.com",
+    "role": "ORGANIZER"
+  }
+]

@@ -1,0 +1,1211 @@
+{
+  "generatedAt": "2026-05-30T09:22:31",
+  "source": "http://localhost:8080",
+  "flow": "API REST Spring Boot → Python requests → Pandas → Matplotlib → Dashboard React",
+  "endpointsConsumed": [
+    "/api/events",
+    "/api/reservations",
+    "/api/users",
+    "/api/categories"
+  ],
+  "datasetSizes": {
+    "events": 13,
+    "reservations": 100,
+    "users": 23,
+    "categories": 7
+  },
+  "kpis": {
+    "totalEvents": 13,
+    "publishedEvents": 10,
+    "totalCapacity": 427,
+    "totalReservations": 100,
+    "activeReservations": 86,
+    "checkedInReservations": 33,
+    "cancelledReservations": 14,
+    "attendees": 20,
+    "checkinRate": 38.37,
+    "averageOccupancyRate": 18.15,
+    "topCity": "Barranquilla"
+  },
+  "filters": [
+    {
+      "id": "f01_published_high_capacity",
+      "question": "¿Qué eventos publicados tienen capacidad alta (>= 40 cupos)?",
+      "query": "status == 'PUBLISHED' and capacity >= 40",
+      "recordCount": 4,
+      "sample": [
+        {
+          "id": 2,
+          "title": "Introducción a Spring Boot",
+          "description": "Crea tu primera API REST con Spring Boot.",
+          "venue": "Online",
+          "address": null,
+          "city": "Remoto",
+          "start_at": "2026-06-04 18:00:00",
+          "end_at": "2026-06-04 20:00:00",
+          "capacity": 50,
+          "status": "PUBLISHED",
+          "category_id": 1.0,
+          "category_name": "Programación",
+          "organizer_id": 2,
+          "organizer_name": "Organizador Demo",
+          "event_day": "2026-06-04",
+          "duration_hours": 2.0
+        },
+        {
+          "id": 3,
+          "title": "UX/UI para Developers",
+          "description": "Principios de diseño aplicados a productos web.",
+          "venue": "Auditorio Central",
+          "address": "Carrera 7 # 123-45",
+          "city": "Bogotá",
+          "start_at": "2026-06-07 10:00:00",
+          "end_at": "2026-06-07 13:00:00",
+          "capacity": 40,
+          "status": "PUBLISHED",
+          "category_id": 2.0,
+          "category_name": "Diseño",
+          "organizer_id": 2,
+          "organizer_name": "Organizador Demo",
+          "event_day": "2026-06-07",
+          "duration_hours": 3.0
+        },
+        {
+          "id": 5,
+          "title": "Pitch de Startups",
+          "description": "De idea a negocio validable.",
+          "venue": "Cámara de Comercio",
+          "address": "Centro, Calle 30 # 10-20",
+          "city": "Barranquilla",
+          "start_at": "2026-06-11 09:30:00",
+          "end_at": "2026-06-11 11:30:00",
+          "capacity": 60,
+          "status": "PUBLISHED",
+          "category_id": 3.0,
+          "category_name": "Negocios",
+          "organizer_id": 2,
+          "organizer_name": "Organizador Demo",
+          "event_day": "2026-06-11",
+          "duration_hours": 2.0
+        },
+        {
+          "id": 7,
+          "title": "IA Generativa aplicada a Proyectos",
+          "description": "Casos de uso reales con IA generativa.",
+          "venue": "Centro de Innovación",
+          "address": "Av. Circunvalar # 12-44",
+          "city": "Pereira",
+          "start_at": "2026-06-17 16:00:00",
+          "end_at": "2026-06-17 19:00:00",
+          "capacity": 45,
+          "status": "PUBLISHED",
+          "category_id": 5.0,
+          "category_name": "Inteligencia Artificial",
+          "organizer_id": 2,
+          "organizer_name": "Organizador Demo",
+          "event_day": "2026-06-17",
+          "duration_hours": 3.0
+        }
+      ]
+    },
+    {
+      "id": "f02_strategic_cities",
+      "question": "¿Qué eventos publicados están en ciudades estratégicas o modalidad remota?",
+      "query": "status == 'PUBLISHED' and city in @strategic_cities and capacity >= 25",
+      "recordCount": 4,
+      "sample": [
+        {
+          "id": 1,
+          "title": "Taller de Java Básico",
+          "description": "Aprende fundamentos de Java y POO.",
+          "venue": "Campus CESDE",
+          "address": "Calle 00 #00-00",
+          "city": "Medellín",
+          "start_at": "2026-06-02 09:00:00",
+          "end_at": "2026-06-02 12:00:00",
+          "capacity": 30,
+          "status": "PUBLISHED",
+          "category_id": 1.0,
+          "category_name": "Programación",
+          "organizer_id": 2,
+          "organizer_name": "Organizador Demo",
+          "event_day": "2026-06-02",
+          "duration_hours": 3.0
+        },
+        {
+          "id": 2,
+          "title": "Introducción a Spring Boot",
+          "description": "Crea tu primera API REST con Spring Boot.",
+          "venue": "Online",
+          "address": null,
+          "city": "Remoto",
+          "start_at": "2026-06-04 18:00:00",
+          "end_at": "2026-06-04 20:00:00",
+          "capacity": 50,
+          "status": "PUBLISHED",
+          "category_id": 1.0,
+          "category_name": "Programación",
+          "organizer_id": 2,
+          "organizer_name": "Organizador Demo",
+          "event_day": "2026-06-04",
+          "duration_hours": 2.0
+        },
+        {
+          "id": 3,
+          "title": "UX/UI para Developers",
+          "description": "Principios de diseño aplicados a productos web.",
+          "venue": "Auditorio Central",
+          "address": "Carrera 7 # 123-45",
+          "city": "Bogotá",
+          "start_at": "2026-06-07 10:00:00",
+          "end_at": "2026-06-07 13:00:00",
+          "capacity": 40,
+          "status": "PUBLISHED",
+          "category_id": 2.0,
+          "category_name": "Diseño",
+          "organizer_id": 2,
+          "organizer_name": "Organizador Demo",
+          "event_day": "2026-06-07",
+          "duration_hours": 3.0
+        },
+        {
+          "id": 4,
+          "title": "Git & GitHub Flujo Profesional",
+          "description": "Branching, PRs y code review.",
+          "venue": "Sede Norte",
+          "address": "Av. 5 # 55-10",
+          "city": "Cali",
+          "start_at": "2026-06-09 14:00:00",
+          "end_at": "2026-06-09 17:00:00",
+          "capacity": 35,
+          "status": "PUBLISHED",
+          "category_id": 1.0,
+          "category_name": "Programación",
+          "organizer_id": 2,
+          "organizer_name": "Organizador Demo",
+          "event_day": "2026-06-09",
+          "duration_hours": 3.0
+        }
+      ]
+    },
+    {
+      "id": "f03_active_large_event_reservations",
+      "question": "¿Qué reservas activas pertenecen a eventos con buena capacidad operativa?",
+      "query": "status in @active_statuses and event_capacity >= 30",
+      "recordCount": 73,
+      "sample": [
+        {
+          "id": 1,
+          "status": "CONFIRMED",
+          "qr_token": "eab5e03e-7bbe-4469-a130-d5b0d7565dd5",
+          "cancelled_at": null,
+          "checked_in_at": null,
+          "event_id": 1,
+          "event_title": "Taller de Java Básico",
+          "event_city": "Medellín",
+          "event_capacity": 30,
+          "event_status": "PUBLISHED",
+          "event_category": "Programación",
+          "user_id": 3,
+          "user_name": "Asistente Demo",
+          "user_email": "attendee@tallerhub.com",
+          "user_role": "ATTENDEE"
+        },
+        {
+          "id": 2,
+          "status": "CONFIRMED",
+          "qr_token": "59f14417-1718-426f-b4a4-4e364ef6def9",
+          "cancelled_at": null,
+          "checked_in_at": null,
+          "event_id": 1,
+          "event_title": "Taller de Java Básico",
+          "event_city": "Medellín",
+          "event_capacity": 30,
+          "event_status": "PUBLISHED",
+          "event_category": "Programación",
+          "user_id": 4,
+          "user_name": "Laura Gómez",
+          "user_email": "laura@tallerhub.com",
+          "user_role": "ATTENDEE"
+        },
+        {
+          "id": 3,
+          "status": "CONFIRMED",
+          "qr_token": "87c30739-fe7d-46f4-be3e-18bd4d040387",
+          "cancelled_at": null,
+          "checked_in_at": null,
+          "event_id": 1,
+          "event_title": "Taller de Java Básico",
+          "event_city": "Medellín",
+          "event_capacity": 30,
+          "event_status": "PUBLISHED",
+          "event_category": "Programación",
+          "user_id": 5,
+          "user_name": "Mateo Torres",
+          "user_email": "mateo@tallerhub.com",
+          "user_role": "ATTENDEE"
+        },
+        {
+          "id": 4,
+          "status": "CHECKED_IN",
+          "qr_token": "e7722d83-b346-430c-8ced-13edad8c2c02",
+          "cancelled_at": null,
+          "checked_in_at": "2026-05-30T06:53:57.667283",
+          "event_id": 1,
+          "event_title": "Taller de Java Básico",
+          "event_city": "Medellín",
+          "event_capacity": 30,
+          "event_status": "PUBLISHED",
+          "event_category": "Programación",
+          "user_id": 6,
+          "user_name": "Sofía Restrepo",
+          "user_email": "sofia@tallerhub.com",
+          "user_role": "ATTENDEE"
+        },
+        {
+          "id": 5,
+          "status": "CONFIRMED",
+          "qr_token": "40a8f093-96be-47fd-bfea-e960df051199",
+          "cancelled_at": null,
+          "checked_in_at": null,
+          "event_id": 1,
+          "event_title": "Taller de Java Básico",
+          "event_city": "Medellín",
+          "event_capacity": 30,
+          "event_status": "PUBLISHED",
+          "event_category": "Programación",
+          "user_id": 7,
+          "user_name": "Daniel Pérez",
+          "user_email": "daniel@tallerhub.com",
+          "user_role": "ATTENDEE"
+        },
+        {
+          "id": 6,
+          "status": "CONFIRMED",
+          "qr_token": "28d26dff-d076-4efc-a188-5d7655c8692c",
+          "cancelled_at": null,
+          "checked_in_at": null,
+          "event_id": 1,
+          "event_title": "Taller de Java Básico",
+          "event_city": "Medellín",
+          "event_capacity": 30,
+          "event_status": "PUBLISHED",
+          "event_category": "Programación",
+          "user_id": 8,
+          "user_name": "Valentina Ruiz",
+          "user_email": "valentina@tallerhub.com",
+          "user_role": "ATTENDEE"
+        },
+        {
+          "id": 7,
+          "status": "CHECKED_IN",
+          "qr_token": "72025da8-c188-4966-9db9-501f3999b6c5",
+          "cancelled_at": null,
+          "checked_in_at": "2026-05-30T06:53:57.667283",
+          "event_id": 1,
+          "event_title": "Taller de Java Básico",
+          "event_city": "Medellín",
+          "event_capacity": 30,
+          "event_status": "PUBLISHED",
+          "event_category": "Programación",
+          "user_id": 9,
+          "user_name": "Camila Moreno",
+          "user_email": "camila@tallerhub.com",
+          "user_role": "ATTENDEE"
+        },
+        {
+          "id": 9,
+          "status": "CONFIRMED",
+          "qr_token": "7628b0ee-83c7-4603-8a97-8da31450a7f1",
+          "cancelled_at": null,
+          "checked_in_at": null,
+          "event_id": 2,
+          "event_title": "Introducción a Spring Boot",
+          "event_city": "Remoto",
+          "event_capacity": 50,
+          "event_status": "PUBLISHED",
+          "event_category": "Programación",
+          "user_id": 4,
+          "user_name": "Laura Gómez",
+          "user_email": "laura@tallerhub.com",
+          "user_role": "ATTENDEE"
+        }
+      ]
+    },
+    {
+      "id": "f04_cancelled_medium_events",
+      "question": "¿En qué eventos medianos/grandes aparecen reservas canceladas?",
+      "query": "status == 'CANCELLED' and event_capacity >= 25",
+      "recordCount": 14,
+      "sample": [
+        {
+          "id": 8,
+          "status": "CANCELLED",
+          "qr_token": "514b47bb-3cc1-4366-a329-f1c4d25283d6",
+          "cancelled_at": "2026-05-29T08:53:57.667283",
+          "checked_in_at": null,
+          "event_id": 1,
+          "event_title": "Taller de Java Básico",
+          "event_city": "Medellín",
+          "event_capacity": 30,
+          "event_status": "PUBLISHED",
+          "event_category": "Programación",
+          "user_id": 10,
+          "user_name": "Andrés Cano",
+          "user_email": "andres@tallerhub.com",
+          "user_role": "ATTENDEE"
+        },
+        {
+          "id": 15,
+          "status": "CANCELLED",
+          "qr_token": "fb59169b-83bb-469f-a249-093cf6d24d61",
+          "cancelled_at": "2026-05-29T08:53:57.667283",
+          "checked_in_at": null,
+          "event_id": 2,
+          "event_title": "Introducción a Spring Boot",
+          "event_city": "Remoto",
+          "event_capacity": 50,
+          "event_status": "PUBLISHED",
+          "event_category": "Programación",
+          "user_id": 10,
+          "user_name": "Andrés Cano",
+          "user_email": "andres@tallerhub.com",
+          "user_role": "ATTENDEE"
+        },
+        {
+          "id": 25,
+          "status": "CANCELLED",
+          "qr_token": "8ce2571a-d3aa-4b66-bcad-1ec3f5adcd5f",
+          "cancelled_at": "2026-05-29T08:53:57.668279",
+          "checked_in_at": null,
+          "event_id": 3,
+          "event_title": "UX/UI para Developers",
+          "event_city": "Bogotá",
+          "event_capacity": 40,
+          "event_status": "PUBLISHED",
+          "event_category": "Diseño",
+          "user_id": 10,
+          "user_name": "Andrés Cano",
+          "user_email": "andres@tallerhub.com",
+          "user_role": "ATTENDEE"
+        },
+        {
+          "id": 32,
+          "status": "CANCELLED",
+          "qr_token": "03a1a99a-eb5f-4110-aff8-4d8daf84b591",
+          "cancelled_at": "2026-05-29T08:53:57.668279",
+          "checked_in_at": null,
+          "event_id": 3,
+          "event_title": "UX/UI para Developers",
+          "event_city": "Bogotá",
+          "event_capacity": 40,
+          "event_status": "PUBLISHED",
+          "event_category": "Diseño",
+          "user_id": 17,
+          "user_name": "Sara Montoya",
+          "user_email": "sara@tallerhub.com",
+          "user_role": "ATTENDEE"
+        },
+        {
+          "id": 38,
+          "status": "CANCELLED",
+          "qr_token": "28b93ca5-4997-4fdd-86ee-efc89e011ead",
+          "cancelled_at": "2026-05-29T08:53:57.669283",
+          "checked_in_at": null,
+          "event_id": 4,
+          "event_title": "Git & GitHub Flujo Profesional",
+          "event_city": "Cali",
+          "event_capacity": 35,
+          "event_status": "PUBLISHED",
+          "event_category": "Programación",
+          "user_id": 10,
+          "user_name": "Andrés Cano",
+          "user_email": "andres@tallerhub.com",
+          "user_role": "ATTENDEE"
+        },
+        {
+          "id": 45,
+          "status": "CANCELLED",
+          "qr_token": "4cbec01e-79ef-49e8-b020-a4c4a3a33e5a",
+          "cancelled_at": "2026-05-29T08:53:57.670281",
+          "checked_in_at": null,
+          "event_id": 4,
+          "event_title": "Git & GitHub Flujo Profesional",
+          "event_city": "Cali",
+          "event_capacity": 35,
+          "event_status": "PUBLISHED",
+          "event_category": "Programación",
+          "user_id": 17,
+          "user_name": "Sara Montoya",
+          "user_email": "sara@tallerhub.com",
+          "user_role": "ATTENDEE"
+        },
+        {
+          "id": 54,
+          "status": "CANCELLED",
+          "qr_token": "5747002b-c1fd-4083-aeec-c67cb6da109f",
+          "cancelled_at": "2026-05-29T08:53:57.671282",
+          "checked_in_at": null,
+          "event_id": 5,
+          "event_title": "Pitch de Startups",
+          "event_city": "Barranquilla",
+          "event_capacity": 60,
+          "event_status": "PUBLISHED",
+          "event_category": "Negocios",
+          "user_id": 10,
+          "user_name": "Andrés Cano",
+          "user_email": "andres@tallerhub.com",
+          "user_role": "ATTENDEE"
+        },
+        {
+          "id": 63,
+          "status": "CANCELLED",
+          "qr_token": "8ff0ea9e-898c-45c6-b013-b663dcef95e0",
+          "cancelled_at": "2026-05-29T08:53:57.671282",
+          "checked_in_at": null,
+          "event_id": 6,
+          "event_title": "Pandas para Análisis Exploratorio",
+          "event_city": "Cartagena",
+          "event_capacity": 25,
+          "event_status": "PUBLISHED",
+          "event_category": "Data / Analítica",
+          "user_id": 10,
+          "user_name": "Andrés Cano",
+          "user_email": "andres@tallerhub.com",
+          "user_role": "ATTENDEE"
+        }
+      ]
+    },
+    {
+      "id": "f05_low_occupancy_published",
+      "question": "¿Qué eventos publicados tienen baja ocupación y requieren promoción?",
+      "query": "status == 'PUBLISHED' and occupancy_rate < 0.5 and capacity >= 25",
+      "recordCount": 8,
+      "sample": [
+        {
+          "id": 1,
+          "title": "Taller de Java Básico",
+          "description": "Aprende fundamentos de Java y POO.",
+          "venue": "Campus CESDE",
+          "address": "Calle 00 #00-00",
+          "city": "Medellín",
+          "start_at": "2026-06-02 09:00:00",
+          "end_at": "2026-06-02 12:00:00",
+          "capacity": 30,
+          "status": "PUBLISHED",
+          "category_id": 1.0,
+          "category_name": "Programación",
+          "organizer_id": 2,
+          "organizer_name": "Organizador Demo",
+          "event_day": "2026-06-02",
+          "duration_hours": 3.0,
+          "event_id": 1.0,
+          "total_reservations": 8,
+          "active_reservations": 7,
+          "checked_in_reservations": 2,
+          "occupancy_rate": 0.2333,
+          "available_seats": 23
+        },
+        {
+          "id": 2,
+          "title": "Introducción a Spring Boot",
+          "description": "Crea tu primera API REST con Spring Boot.",
+          "venue": "Online",
+          "address": null,
+          "city": "Remoto",
+          "start_at": "2026-06-04 18:00:00",
+          "end_at": "2026-06-04 20:00:00",
+          "capacity": 50,
+          "status": "PUBLISHED",
+          "category_id": 1.0,
+          "category_name": "Programación",
+          "organizer_id": 2,
+          "organizer_name": "Organizador Demo",
+          "event_day": "2026-06-04",
+          "duration_hours": 2.0,
+          "event_id": 2.0,
+          "total_reservations": 11,
+          "active_reservations": 10,
+          "checked_in_reservations": 3,
+          "occupancy_rate": 0.2,
+          "available_seats": 40
+        },
+        {
+          "id": 3,
+          "title": "UX/UI para Developers",
+          "description": "Principios de diseño aplicados a productos web.",
+          "venue": "Auditorio Central",
+          "address": "Carrera 7 # 123-45",
+          "city": "Bogotá",
+          "start_at": "2026-06-07 10:00:00",
+          "end_at": "2026-06-07 13:00:00",
+          "capacity": 40,
+          "status": "PUBLISHED",
+          "category_id": 2.0,
+          "category_name": "Diseño",
+          "organizer_id": 2,
+          "organizer_name": "Organizador Demo",
+          "event_day": "2026-06-07",
+          "duration_hours": 3.0,
+          "event_id": 3.0,
+          "total_reservations": 14,
+          "active_reservations": 12,
+          "checked_in_reservations": 5,
+          "occupancy_rate": 0.3,
+          "available_seats": 28
+        },
+        {
+          "id": 4,
+          "title": "Git & GitHub Flujo Profesional",
+          "description": "Branching, PRs y code review.",
+          "venue": "Sede Norte",
+          "address": "Av. 5 # 55-10",
+          "city": "Cali",
+          "start_at": "2026-06-09 14:00:00",
+          "end_at": "2026-06-09 17:00:00",
+          "capacity": 35,
+          "status": "PUBLISHED",
+          "category_id": 1.0,
+          "category_name": "Programación",
+          "organizer_id": 2,
+          "organizer_name": "Organizador Demo",
+          "event_day": "2026-06-09",
+          "duration_hours": 3.0,
+          "event_id": 4.0,
+          "total_reservations": 17,
+          "active_reservations": 15,
+          "checked_in_reservations": 6,
+          "occupancy_rate": 0.4286,
+          "available_seats": 20
+        },
+        {
+          "id": 5,
+          "title": "Pitch de Startups",
+          "description": "De idea a negocio validable.",
+          "venue": "Cámara de Comercio",
+          "address": "Centro, Calle 30 # 10-20",
+          "city": "Barranquilla",
+          "start_at": "2026-06-11 09:30:00",
+          "end_at": "2026-06-11 11:30:00",
+          "capacity": 60,
+          "status": "PUBLISHED",
+          "category_id": 3.0,
+          "category_name": "Negocios",
+          "organizer_id": 2,
+          "organizer_name": "Organizador Demo",
+          "event_day": "2026-06-11",
+          "duration_hours": 2.0,
+          "event_id": 5.0,
+          "total_reservations": 10,
+          "active_reservations": 9,
+          "checked_in_reservations": 3,
+          "occupancy_rate": 0.15,
+          "available_seats": 51
+        },
+        {
+          "id": 6,
+          "title": "Pandas para Análisis Exploratorio",
+          "description": "Limpieza, describe(), query() y groupby().",
+          "venue": "Laboratorio de Sistemas",
+          "address": "Calle 45 # 8-12",
+          "city": "Cartagena",
+          "start_at": "2026-06-14 08:00:00",
+          "end_at": "2026-06-14 11:00:00",
+          "capacity": 25,
+          "status": "PUBLISHED",
+          "category_id": 4.0,
+          "category_name": "Data / Analítica",
+          "organizer_id": 2,
+          "organizer_name": "Organizador Demo",
+          "event_day": "2026-06-14",
+          "duration_hours": 3.0,
+          "event_id": 6.0,
+          "total_reservations": 13,
+          "active_reservations": 11,
+          "checked_in_reservations": 4,
+          "occupancy_rate": 0.44,
+          "available_seats": 14
+        },
+        {
+          "id": 7,
+          "title": "IA Generativa aplicada a Proyectos",
+          "description": "Casos de uso reales con IA generativa.",
+          "venue": "Centro de Innovación",
+          "address": "Av. Circunvalar # 12-44",
+          "city": "Pereira",
+          "start_at": "2026-06-17 16:00:00",
+          "end_at": "2026-06-17 19:00:00",
+          "capacity": 45,
+          "status": "PUBLISHED",
+          "category_id": 5.0,
+          "category_name": "Inteligencia Artificial",
+          "organizer_id": 2,
+          "organizer_name": "Organizador Demo",
+          "event_day": "2026-06-17",
+          "duration_hours": 3.0,
+          "event_id": 7.0,
+          "total_reservations": 16,
+          "active_reservations": 13,
+          "checked_in_reservations": 5,
+          "occupancy_rate": 0.2889,
+          "available_seats": 32
+        },
+        {
+          "id": 8,
+          "title": "Growth Marketing para Apps",
+          "description": "Métricas, adquisición y retención de usuarios.",
+          "venue": "Coworking Labs",
+          "address": "Cra 33 # 22-15",
+          "city": "Bucaramanga",
+          "start_at": "2026-06-19 10:00:00",
+          "end_at": "2026-06-19 12:00:00",
+          "capacity": 32,
+          "status": "PUBLISHED",
+          "category_id": 6.0,
+          "category_name": "Marketing Digital",
+          "organizer_id": 2,
+          "organizer_name": "Organizador Demo",
+          "event_day": "2026-06-19",
+          "duration_hours": 2.0,
+          "event_id": 8.0,
+          "total_reservations": 9,
+          "active_reservations": 7,
+          "checked_in_reservations": 3,
+          "occupancy_rate": 0.2188,
+          "available_seats": 25
+        }
+      ]
+    },
+    {
+      "id": "f06_programming_or_remote",
+      "question": "¿Qué eventos publicados son remotos o pertenecen a Programación?",
+      "query": "status == 'PUBLISHED' and (city == 'Remoto' or category_name == 'Programación')",
+      "recordCount": 3,
+      "sample": [
+        {
+          "id": 1,
+          "title": "Taller de Java Básico",
+          "description": "Aprende fundamentos de Java y POO.",
+          "venue": "Campus CESDE",
+          "address": "Calle 00 #00-00",
+          "city": "Medellín",
+          "start_at": "2026-06-02 09:00:00",
+          "end_at": "2026-06-02 12:00:00",
+          "capacity": 30,
+          "status": "PUBLISHED",
+          "category_id": 1.0,
+          "category_name": "Programación",
+          "organizer_id": 2,
+          "organizer_name": "Organizador Demo",
+          "event_day": "2026-06-02",
+          "duration_hours": 3.0,
+          "event_id": 1.0,
+          "total_reservations": 8,
+          "active_reservations": 7,
+          "checked_in_reservations": 2,
+          "occupancy_rate": 0.2333,
+          "available_seats": 23
+        },
+        {
+          "id": 2,
+          "title": "Introducción a Spring Boot",
+          "description": "Crea tu primera API REST con Spring Boot.",
+          "venue": "Online",
+          "address": null,
+          "city": "Remoto",
+          "start_at": "2026-06-04 18:00:00",
+          "end_at": "2026-06-04 20:00:00",
+          "capacity": 50,
+          "status": "PUBLISHED",
+          "category_id": 1.0,
+          "category_name": "Programación",
+          "organizer_id": 2,
+          "organizer_name": "Organizador Demo",
+          "event_day": "2026-06-04",
+          "duration_hours": 2.0,
+          "event_id": 2.0,
+          "total_reservations": 11,
+          "active_reservations": 10,
+          "checked_in_reservations": 3,
+          "occupancy_rate": 0.2,
+          "available_seats": 40
+        },
+        {
+          "id": 4,
+          "title": "Git & GitHub Flujo Profesional",
+          "description": "Branching, PRs y code review.",
+          "venue": "Sede Norte",
+          "address": "Av. 5 # 55-10",
+          "city": "Cali",
+          "start_at": "2026-06-09 14:00:00",
+          "end_at": "2026-06-09 17:00:00",
+          "capacity": 35,
+          "status": "PUBLISHED",
+          "category_id": 1.0,
+          "category_name": "Programación",
+          "organizer_id": 2,
+          "organizer_name": "Organizador Demo",
+          "event_day": "2026-06-09",
+          "duration_hours": 3.0,
+          "event_id": 4.0,
+          "total_reservations": 17,
+          "active_reservations": 15,
+          "checked_in_reservations": 6,
+          "occupancy_rate": 0.4286,
+          "available_seats": 20
+        }
+      ]
+    }
+  ],
+  "summaries": {
+    "eventsByCity": [
+      {
+        "city": "Barranquilla",
+        "events_count": 2,
+        "capacity_total": 80,
+        "capacity_avg": 40.0
+      },
+      {
+        "city": "Medellin",
+        "events_count": 2,
+        "capacity_total": 40,
+        "capacity_avg": 20.0
+      },
+      {
+        "city": "Bogotá",
+        "events_count": 1,
+        "capacity_total": 40,
+        "capacity_avg": 40.0
+      },
+      {
+        "city": "Bucaramanga",
+        "events_count": 1,
+        "capacity_total": 32,
+        "capacity_avg": 32.0
+      },
+      {
+        "city": "Cali",
+        "events_count": 1,
+        "capacity_total": 35,
+        "capacity_avg": 35.0
+      },
+      {
+        "city": "Envigado",
+        "events_count": 1,
+        "capacity_total": 22,
+        "capacity_avg": 22.0
+      },
+      {
+        "city": "Cartagena",
+        "events_count": 1,
+        "capacity_total": 25,
+        "capacity_avg": 25.0
+      },
+      {
+        "city": "Manizales",
+        "events_count": 1,
+        "capacity_total": 28,
+        "capacity_avg": 28.0
+      },
+      {
+        "city": "Medellín",
+        "events_count": 1,
+        "capacity_total": 30,
+        "capacity_avg": 30.0
+      },
+      {
+        "city": "Pereira",
+        "events_count": 1,
+        "capacity_total": 45,
+        "capacity_avg": 45.0
+      },
+      {
+        "city": "Remoto",
+        "events_count": 1,
+        "capacity_total": 50,
+        "capacity_avg": 50.0
+      }
+    ],
+    "eventsByCategory": [
+      {
+        "category_name": "Programación",
+        "events_count": 3,
+        "capacity_total": 115,
+        "capacity_avg": 38.33
+      },
+      {
+        "category_name": "Diseño",
+        "events_count": 2,
+        "capacity_total": 62,
+        "capacity_avg": 31.0
+      },
+      {
+        "category_name": "Negocios",
+        "events_count": 1,
+        "capacity_total": 60,
+        "capacity_avg": 60.0
+      },
+      {
+        "category_name": "Data / Analítica",
+        "events_count": 2,
+        "capacity_total": 53,
+        "capacity_avg": 26.5
+      },
+      {
+        "category_name": "Inteligencia Artificial",
+        "events_count": 1,
+        "capacity_total": 45,
+        "capacity_avg": 45.0
+      },
+      {
+        "category_name": "Ocio",
+        "events_count": 2,
+        "capacity_total": 40,
+        "capacity_avg": 20.0
+      },
+      {
+        "category_name": "Marketing Digital",
+        "events_count": 1,
+        "capacity_total": 32,
+        "capacity_avg": 32.0
+      },
+      {
+        "category_name": "Sin categoría",
+        "events_count": 1,
+        "capacity_total": 20,
+        "capacity_avg": 20.0
+      }
+    ],
+    "reservationsByStatus": [
+      {
+        "status": "CONFIRMED",
+        "count": 53
+      },
+      {
+        "status": "CHECKED_IN",
+        "count": 33
+      },
+      {
+        "status": "CANCELLED",
+        "count": 14
+      }
+    ],
+    "reservationsByCityStatus": [
+      {
+        "event_city": "Barranquilla",
+        "status": "CONFIRMED",
+        "count": 6
+      },
+      {
+        "event_city": "Barranquilla",
+        "status": "CHECKED_IN",
+        "count": 4
+      },
+      {
+        "event_city": "Barranquilla",
+        "status": "CANCELLED",
+        "count": 1
+      },
+      {
+        "event_city": "Bogotá",
+        "status": "CONFIRMED",
+        "count": 7
+      },
+      {
+        "event_city": "Bogotá",
+        "status": "CHECKED_IN",
+        "count": 5
+      },
+      {
+        "event_city": "Bogotá",
+        "status": "CANCELLED",
+        "count": 2
+      },
+      {
+        "event_city": "Bucaramanga",
+        "status": "CONFIRMED",
+        "count": 4
+      },
+      {
+        "event_city": "Bucaramanga",
+        "status": "CHECKED_IN",
+        "count": 3
+      },
+      {
+        "event_city": "Bucaramanga",
+        "status": "CANCELLED",
+        "count": 2
+      },
+      {
+        "event_city": "Cali",
+        "status": "CONFIRMED",
+        "count": 9
+      },
+      {
+        "event_city": "Cali",
+        "status": "CHECKED_IN",
+        "count": 6
+      },
+      {
+        "event_city": "Cali",
+        "status": "CANCELLED",
+        "count": 2
+      },
+      {
+        "event_city": "Cartagena",
+        "status": "CONFIRMED",
+        "count": 7
+      },
+      {
+        "event_city": "Cartagena",
+        "status": "CHECKED_IN",
+        "count": 4
+      },
+      {
+        "event_city": "Cartagena",
+        "status": "CANCELLED",
+        "count": 2
+      },
+      {
+        "event_city": "Medellin",
+        "status": "CHECKED_IN",
+        "count": 1
+      },
+      {
+        "event_city": "Medellín",
+        "status": "CONFIRMED",
+        "count": 5
+      },
+      {
+        "event_city": "Medellín",
+        "status": "CHECKED_IN",
+        "count": 2
+      },
+      {
+        "event_city": "Medellín",
+        "status": "CANCELLED",
+        "count": 1
+      },
+      {
+        "event_city": "Pereira",
+        "status": "CONFIRMED",
+        "count": 8
+      },
+      {
+        "event_city": "Pereira",
+        "status": "CHECKED_IN",
+        "count": 5
+      },
+      {
+        "event_city": "Pereira",
+        "status": "CANCELLED",
+        "count": 3
+      },
+      {
+        "event_city": "Remoto",
+        "status": "CONFIRMED",
+        "count": 7
+      },
+      {
+        "event_city": "Remoto",
+        "status": "CHECKED_IN",
+        "count": 3
+      },
+      {
+        "event_city": "Remoto",
+        "status": "CANCELLED",
+        "count": 1
+      }
+    ],
+    "usersByRole": [
+      {
+        "role": "ATTENDEE",
+        "count": 20
+      },
+      {
+        "role": "ORGANIZER",
+        "count": 2
+      },
+      {
+        "role": "ADMIN",
+        "count": 1
+      }
+    ],
+    "eventOccupancy": [
+      {
+        "id": 4,
+        "title": "Git & GitHub Flujo Profesional",
+        "city": "Cali",
+        "category_name": "Programación",
+        "status": "PUBLISHED",
+        "capacity": 35,
+        "total_reservations": 17,
+        "active_reservations": 15,
+        "checked_in_reservations": 6,
+        "occupancy_rate": 0.4286,
+        "available_seats": 20
+      },
+      {
+        "id": 7,
+        "title": "IA Generativa aplicada a Proyectos",
+        "city": "Pereira",
+        "category_name": "Inteligencia Artificial",
+        "status": "PUBLISHED",
+        "capacity": 45,
+        "total_reservations": 16,
+        "active_reservations": 13,
+        "checked_in_reservations": 5,
+        "occupancy_rate": 0.2889,
+        "available_seats": 32
+      },
+      {
+        "id": 3,
+        "title": "UX/UI para Developers",
+        "city": "Bogotá",
+        "category_name": "Diseño",
+        "status": "PUBLISHED",
+        "capacity": 40,
+        "total_reservations": 14,
+        "active_reservations": 12,
+        "checked_in_reservations": 5,
+        "occupancy_rate": 0.3,
+        "available_seats": 28
+      },
+      {
+        "id": 6,
+        "title": "Pandas para Análisis Exploratorio",
+        "city": "Cartagena",
+        "category_name": "Data / Analítica",
+        "status": "PUBLISHED",
+        "capacity": 25,
+        "total_reservations": 13,
+        "active_reservations": 11,
+        "checked_in_reservations": 4,
+        "occupancy_rate": 0.44,
+        "available_seats": 14
+      },
+      {
+        "id": 2,
+        "title": "Introducción a Spring Boot",
+        "city": "Remoto",
+        "category_name": "Programación",
+        "status": "PUBLISHED",
+        "capacity": 50,
+        "total_reservations": 11,
+        "active_reservations": 10,
+        "checked_in_reservations": 3,
+        "occupancy_rate": 0.2,
+        "available_seats": 40
+      },
+      {
+        "id": 5,
+        "title": "Pitch de Startups",
+        "city": "Barranquilla",
+        "category_name": "Negocios",
+        "status": "PUBLISHED",
+        "capacity": 60,
+        "total_reservations": 10,
+        "active_reservations": 9,
+        "checked_in_reservations": 3,
+        "occupancy_rate": 0.15,
+        "available_seats": 51
+      },
+      {
+        "id": 8,
+        "title": "Growth Marketing para Apps",
+        "city": "Bucaramanga",
+        "category_name": "Marketing Digital",
+        "status": "PUBLISHED",
+        "capacity": 32,
+        "total_reservations": 9,
+        "active_reservations": 7,
+        "checked_in_reservations": 3,
+        "occupancy_rate": 0.2188,
+        "available_seats": 25
+      },
+      {
+        "id": 1,
+        "title": "Taller de Java Básico",
+        "city": "Medellín",
+        "category_name": "Programación",
+        "status": "PUBLISHED",
+        "capacity": 30,
+        "total_reservations": 8,
+        "active_reservations": 7,
+        "checked_in_reservations": 2,
+        "occupancy_rate": 0.2333,
+        "available_seats": 23
+      },
+      {
+        "id": 12,
+        "title": "Torneo de futbol",
+        "city": "Medellin",
+        "category_name": "Sin categoría",
+        "status": "PUBLISHED",
+        "capacity": 20,
+        "total_reservations": 1,
+        "active_reservations": 1,
+        "checked_in_reservations": 1,
+        "occupancy_rate": 0.05,
+        "available_seats": 19
+      },
+      {
+        "id": 13,
+        "title": "Torneo de Basket",
+        "city": "Barranquilla",
+        "category_name": "Ocio",
+        "status": "PUBLISHED",
+        "capacity": 20,
+        "total_reservations": 1,
+        "active_reservations": 1,
+        "checked_in_reservations": 1,
+        "occupancy_rate": 0.05,
+        "available_seats": 19
+      }
+    ]
+  },
+  "charts": [
+    {
+      "id": "events_by_city",
+      "title": "Eventos por ciudad",
+      "type": "Barras",
+      "image": "/analytics/charts/events_by_city.png",
+      "conclusion": "La ciudad con más eventos registrados es Barranquilla, lo que indica mayor concentración de oferta allí."
+    },
+    {
+      "id": "reservations_by_status",
+      "title": "Reservas por estado",
+      "type": "Pie",
+      "image": "/analytics/charts/reservations_by_status.png",
+      "conclusion": "El estado predominante de reservas es CONFIRMED; ayuda a medir conversión, cancelaciones y asistencia."
+    },
+    {
+      "id": "events_timeline",
+      "title": "Eventos por fecha",
+      "type": "Líneas",
+      "image": "/analytics/charts/events_timeline.png",
+      "conclusion": "La línea permite identificar picos de programación y días con mayor carga operativa."
+    },
+    {
+      "id": "capacity_vs_active_reservations",
+      "title": "Capacidad vs reservas activas",
+      "type": "Scatter",
+      "image": "/analytics/charts/capacity_vs_active_reservations.png",
+      "conclusion": "El scatter compara capacidad con demanda real; eventos por debajo de la diagonal ocupan pocos cupos."
+    },
+    {
+      "id": "capacity_histogram",
+      "title": "Distribución de capacidad",
+      "type": "Histograma",
+      "image": "/analytics/charts/capacity_histogram.png",
+      "conclusion": "La capacidad promedio es de 32.85 cupos; sirve para ajustar logística y tamaños de sala."
+    },
+    {
+      "id": "capacity_by_category_boxplot",
+      "title": "Capacidad por categoría",
+      "type": "Boxplot",
+      "image": "/analytics/charts/capacity_by_category_boxplot.png",
+      "conclusion": "El boxplot evidencia qué categorías manejan eventos con mayor variabilidad de cupos."
+    }
+  ]
+}

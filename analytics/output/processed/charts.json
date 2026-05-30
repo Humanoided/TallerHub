@@ -1,0 +1,44 @@
+[
+  {
+    "id": "events_by_city",
+    "title": "Eventos por ciudad",
+    "type": "Barras",
+    "image": "/analytics/charts/events_by_city.png",
+    "conclusion": "La ciudad con más eventos registrados es Barranquilla, lo que indica mayor concentración de oferta allí."
+  },
+  {
+    "id": "reservations_by_status",
+    "title": "Reservas por estado",
+    "type": "Pie",
+    "image": "/analytics/charts/reservations_by_status.png",
+    "conclusion": "El estado predominante de reservas es CONFIRMED; ayuda a medir conversión, cancelaciones y asistencia."
+  },
+  {
+    "id": "events_timeline",
+    "title": "Eventos por fecha",
+    "type": "Líneas",
+    "image": "/analytics/charts/events_timeline.png",
+    "conclusion": "La línea permite identificar picos de programación y días con mayor carga operativa."
+  },
+  {
+    "id": "capacity_vs_active_reservations",
+    "title": "Capacidad vs reservas activas",
+    "type": "Scatter",
+    "image": "/analytics/charts/capacity_vs_active_reservations.png",
+    "conclusion": "El scatter compara capacidad con demanda real; eventos por debajo de la diagonal ocupan pocos cupos."
+  },
+  {
+    "id": "capacity_histogram",
+    "title": "Distribución de capacidad",
+    "type": "Histograma",
+    "image": "/analytics/charts/capacity_histogram.png",
+    "conclusion": "La capacidad promedio es de 32.85 cupos; sirve para ajustar logística y tamaños de sala."
+  },
+  {
+    "id": "capacity_by_category_boxplot",
+    "title": "Capacidad por categoría",
+    "type": "Boxplot",
+    "image": "/analytics/charts/capacity_by_category_boxplot.png",
+    "conclusion": "El boxplot evidencia qué categorías manejan eventos con mayor variabilidad de cupos."
+  }
+]

@@ -1,0 +1,43 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: tallerhub-db
+    environment:
+      POSTGRES_DB: tallerhub
+      POSTGRES_USER: tallerhub
+      POSTGRES_PASSWORD: tallerhub
+    ports:
+      - "5432:5432"
+    volumes:
+      - tallerhub_db:/var/lib/postgresql/data
+
+  api:
+    build:
+      context: ./tallerhub-api
+    container_name: tallerhub-api
+    depends_on:
+      - db
+    environment:
+      SPRING_PROFILES_ACTIVE: postgres
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/tallerhub
+      SPRING_DATASOURCE_USERNAME: tallerhub
+      SPRING_DATASOURCE_PASSWORD: tallerhub
+      # Cambia esto en producción
+      APP_JWT_SECRET: "cambia-esto-por-una-clave-super-secreta-de-32-bytes-minimo"
+      APP_COOKIE_SECURE: "false"
+      # Si accedes al API directamente desde el browser (sin proxy), agrega tu origin aquí
+      APP_CORS_ALLOWED_ORIGINS: "http://localhost:5173"
+    ports:
+      - "8080:8080"
+
+  ui:
+    build:
+      context: ./tallerhub-ui
+    container_name: tallerhub-ui
+    depends_on:
+      - api
+    ports:
+      - "5173:80"
+
+volumes:
+  tallerhub_db:
